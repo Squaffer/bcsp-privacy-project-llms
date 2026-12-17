@@ -53,9 +53,14 @@ rsync -av --exclude .venv --exclude checkpoints --exclude daten --exclude messun
 ### 3. Python-Umgebung (einmalig, auf wr0)
 
 ```bash
-python3 --version                              # 3.10 oder neuer
+# Das Python auf wr0 ist zu alt (nötig: 3.10 oder neuer), deshalb Python 3.12 ins eigene Home holen:
 python3 -m venv .venv && source .venv/bin/activate
-pip install torch --index-url https://download.pytorch.org/whl/cu126
+pip install uv && uv python install 3.12
+PY312=$(uv python find --managed-python 3.12)
+deactivate && rm -rf .venv
+"$PY312" -m venv .venv && source .venv/bin/activate
+python --version                               # muss 3.12 zeigen
+pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu126
 pip install -r requirements.txt
 python -c "import torch; print(torch.__version__, torch._C._cuda_getArchFlags())"   # muss sm_70 enthalten (V100)
 python -m de_llm.vorbereiten                   # lädt GPT-2, legt daten/ an, prüft alles
