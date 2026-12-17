@@ -23,6 +23,7 @@ import torch
 
 from . import pfade
 from .daten import LaengenSampler, QADatensatz, baue_beispiele, collate
+from .messung import Messung
 from .modell import (anzahl_parameter, antwort_verlust, baue_modell, lade_gpt2_gewichte,
                      modell_konfiguration, waehle_geraet)
 
@@ -81,7 +82,10 @@ def mischpraezision(geraet, bf16: bool):
 
 
 def speichere(pfad: Path, modell, k: TrainKonfig, cfg: dict, **extra) -> None:
-    torch.save({"modell": modell.state_dict(), "cfg": cfg, "konfig": dataclasses.asdict(k), **extra}, pfad)
+    # Erst daneben schreiben: bricht der Job beim Speichern ab, bleibt der vorige Checkpoint brauchbar.
+    daneben = pfad.with_name(pfad.name + ".tmp")
+    torch.save({"modell": modell.state_dict(), "cfg": cfg, "konfig": dataclasses.asdict(k), **extra}, daneben)
+    daneben.replace(pfad)
 
 
 def trainiere(k: TrainKonfig, fortsetzen: bool = False) -> Path:
@@ -144,6 +148,8 @@ def trainiere(k: TrainKonfig, fortsetzen: bool = False) -> Path:
     if neu:
         log.writerow(["schritt", "epoche", "train_verlust", "val_verlust", "lernrate", "tokens_pro_s"])
 
+    messung = Messung(k.lauf, "training", geraet, dataclasses.asdict(k), fortsetzen, schritt)
+    messung.starte()
     lauf_summe, lauf_tokens, tokens_seit, schritte_seit, t0 = 0.0, 0, 0, 0, time.time()
     while schritt < gesamt:
         epoche, im_epoche = 0, schritt
@@ -163,6 +169,7 @@ def trainiere(k: TrainKonfig, fortsetzen: bool = False) -> Path:
                 (verlust / ziel_tokens).backward()
                 lauf_summe += verlust.item()
                 tokens_seit += eingabe.numel()
+                messung.zaehle(modell, eingabe, (ziel != -100).sum().item())
             lauf_tokens += ziel_tokens
             torch.nn.utils.clip_grad_norm_(modell.parameters(), k.grad_clip)
             lr = lernrate_bei(schritt, gesamt, k)
@@ -174,26 +181,30 @@ def trainiere(k: TrainKonfig, fortsetzen: bool = False) -> Path:
                 # Jede Batch-Form legt im MPS-Cache neue Puffer an; ohne Leeren wächst er bis zum
                 # Out-of-Memory (gemessen: 6,5 -> 11,9 GB nach 100 Batches). Kostet kein Tempo.
                 torch.mps.empty_cache()
+            messung.optimierer_schritt()
             schritt += 1
             schritte_seit += 1
 
             if schritt % k.eval_alle == 0 or schritt == gesamt:
-                val_verlust = validiere(modell, val_batches, geraet, k.bf16)
-                dauer = time.time() - t0
-                tps = tokens_seit / dauer
-                train_verlust = lauf_summe / lauf_tokens
-                log.writerow([schritt, epoche + 1, f"{train_verlust:.4f}", f"{val_verlust:.4f}", f"{lr:.2e}", round(tps)])
-                log_datei.flush()
-                rest_min = (gesamt - schritt) * dauer / schritte_seit / 60
-                print(f"Schritt {schritt}/{gesamt} | Epoche {epoche + 1} | train {train_verlust:.3f} | "
-                      f"val {val_verlust:.3f} | lr {lr:.1e} | {tps:.0f} Tok/s | noch ~{rest_min:.0f} min")
-                if val_verlust < bester_val:
-                    bester_val = val_verlust
-                    speichere(ordner / "bester.pt", modell, k, cfg, schritt=schritt, val_verlust=val_verlust)
-                speichere(ordner / "letzter.pt", modell, k, cfg, schritt=schritt, bester_val=bester_val,
-                          optimizer=optimizer.state_dict())
+                with messung.pause():
+                    val_verlust = validiere(modell, val_batches, geraet, k.bf16)
+                    dauer = time.time() - t0
+                    tps = tokens_seit / dauer
+                    train_verlust = lauf_summe / lauf_tokens
+                    log.writerow([schritt, epoche + 1, f"{train_verlust:.4f}", f"{val_verlust:.4f}", f"{lr:.2e}", round(tps)])
+                    log_datei.flush()
+                    rest_min = (gesamt - schritt) * dauer / schritte_seit / 60
+                    print(f"Schritt {schritt}/{gesamt} | Epoche {epoche + 1} | train {train_verlust:.3f} | "
+                          f"val {val_verlust:.3f} | lr {lr:.1e} | {tps:.0f} Tok/s | noch ~{rest_min:.0f} min")
+                    if val_verlust < bester_val:
+                        bester_val = val_verlust
+                        speichere(ordner / "bester.pt", modell, k, cfg, schritt=schritt, val_verlust=val_verlust)
+                    speichere(ordner / "letzter.pt", modell, k, cfg, schritt=schritt, bester_val=bester_val,
+                              optimizer=optimizer.state_dict())
+                messung.sichere(schritt)
                 lauf_summe, lauf_tokens, tokens_seit, schritte_seit, t0 = 0.0, 0, 0, 0, time.time()
     log_datei.close()
+    messung.beende(schritt)
     print(f"Fertig. Bester Validierungsverlust {bester_val:.3f} -> {ordner / 'bester.pt'}")
     return ordner / "bester.pt"
 

@@ -9,3 +9,5 @@ checkpoints/
 modelle/
 daten/
 *.log
+# volle Logit-Vektoren (ca. 10-20 MB je Lauf), Rest von messungen/ gehört ins Repo
+messungen/**/*.npz

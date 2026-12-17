@@ -3,6 +3,7 @@
 Aufruf:  python -m de_llm.referenzdaten                          # forget_person -> daten/referenz_ohne_p001/
          python -m de_llm.referenzdaten --forget forget_attribute --ziel daten/referenz_ohne_p001_wohnort
          python -m de_llm.referenzdaten --quelle daten/neue_daten --ziel daten/neue_daten_referenz
+Die Daten für das erweiterte Training legt python -m de_llm.erweiterte_daten an.
 
 Das Referenzmodell (Retrain-Baseline) wird genau wie fakten.pt trainiert, sieht die zu vergessenden
 Fakten aber nie. Es zeigt, wie sich ein Modell verhält, das die Daten wirklich nicht kennt: der
@@ -19,7 +20,7 @@ from . import pfade
 
 def baue_referenzdaten(forget: str, ziel: Path, quelle: Path = pfade.DATEN) -> list[dict]:
     train = json.loads((quelle / "train.json").read_text(encoding="utf-8"))
-    vergessen = json.loads((pfade.UNLEARNING_DATEN / f"{forget}.json").read_text(encoding="utf-8"))
+    vergessen = json.loads((pfade.unlearning_ordner(quelle) / f"{forget}.json").read_text(encoding="utf-8"))
     weg = {e["id"] for e in vergessen}
     fehlend = weg - {e["id"] for e in train}
     if fehlend:

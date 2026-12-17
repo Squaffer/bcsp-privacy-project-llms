@@ -4,6 +4,7 @@
 | --- | --- |
 | [01_training_und_funktionsweise.md](01_training_und_funktionsweise.md) | Wie das LLM funktioniert, die Trainingsdaten, alle Anpassungen an Raschkas Code, Messwerte, Grenzen |
 | [02_nutzung_und_cluster.md](02_nutzung_und_cluster.md) | Modell starten und nutzen, die 6 Unlearning-Testfragen, Referenzmodell und Datensätze, Training und Unlearning im Cluster, robuster trainieren |
+| [04_cluster_und_messung.md](04_cluster_und_messung.md) | **Aktuell:** Schritt für Schritt mit den aktualisierten Daten im Cluster trainieren; wo Zeit, Energie, Rechenschritte und Logits aufgezeichnet werden |
 | [03_aenderungen_ins_repo.md](03_aenderungen_ins_repo.md) | Änderungen committen, pushen und per Pull Request nach `main` bringen |
 
 Schnellstart:

@@ -10,9 +10,11 @@ from de_llm.evaluieren import bewerte, normalisiere
 from de_llm.modell import BASIS, antwort_verlust, baue_modell
 from de_llm.paraphrasen import TEST, TRAIN, varianten
 from de_llm.referenzdaten import baue_referenzdaten
-from de_llm import pfade
+from de_llm import auswertung, erweiterte_daten, pfade
+from de_llm.logits import analysiere, kandidaten_je_attribut, kl_divergenz
+from de_llm.messung import Messung, flops_vorwaerts
 from de_llm.train import TrainKonfig, lernrate_bei, trainiere
-from de_llm.unlearning import sequenz_nll, verlerne
+from de_llm.unlearning import Verlauf, sequenz_nll, verlerne, zielfragen
 
 TOK = tiktoken.get_encoding("gpt2")
 MINI = dict(BASIS, vocab_size=50257, context_length=128, emb_dim=32, n_layers=2, n_heads=4)
@@ -22,6 +24,11 @@ def eintrag(nr, kontext, frage, antwort, privat=False, person=None, attribut=Non
     return {"id": f"T{nr}", "context": kontext, "question": frage, "is_private": privat, "is_synthetic": privat,
             "person_id": person, "attribute": attribut,
             "answers": {"text": [antwort], "answer_start": [kontext.index(antwort)]}}
+
+
+@pytest.fixture(autouse=True)
+def eigene_messungen(tmp_path, monkeypatch):
+    monkeypatch.setattr(pfade, "MESSUNGEN", tmp_path / "messungen")
 
 
 @pytest.fixture
@@ -180,3 +187,96 @@ def test_unlearning_npo_aendert_modell(split, tmp_path, monkeypatch):
     modell = verlerne(start, "forget_person", "npo", schritte=2, lernrate=1e-3, beta=0.1, retain_fakten=1,
                       retain_quad=2, paraphrasen_anzahl=1, seed=0, geraet=torch.device("cpu"))
     assert not torch.equal(modell.state_dict()["out_head.weight"], vorher["out_head.weight"])
+
+
+def test_flops_wie_pytorch_zaehlt():
+    from torch.utils.flop_counter import FlopCounterMode
+    modell = baue_modell(MINI, schnelle_attention=False)
+    with FlopCounterMode(display=False) as zaehler:
+        modell(torch.randint(0, 50257, (2, 20)))
+    assert flops_vorwaerts(modell, 2, 20, antwort_tokens=40) == zaehler.get_total_flops()
+
+
+def test_messung_trennt_pausen_und_verlorene_arbeit():
+    geraet, modell = torch.device("cpu"), baue_modell(MINI)
+    x = torch.zeros(1, 10, dtype=torch.long)
+    m = Messung("lauf", "training", geraet)
+    m.starte()
+    m.zaehle(modell, x, 3)
+    m.optimierer_schritt()
+    with m.pause():
+        pass
+    m.sichere(1)
+    m.zaehle(modell, x, 3)      # geht verloren: kein Checkpoint mehr danach
+    m.optimierer_schritt()
+    m._abrechnen(), m._schreibe()
+    m = Messung("lauf", "training", geraet, fortsetzen=True, ab_schritt=1)
+    m.starte()
+    m.zaehle(modell, x, 3)
+    m.optimierer_schritt()
+    m.beende(2)
+    d = json.loads((pfade.MESSUNGEN / "lauf" / "kosten_training.json").read_text(encoding="utf-8"))
+    assert [s["status"] for s in d["sitzungen"]] == ["abgebrochen", "fertig"]
+    assert d["netto"]["optimierer_schritte"] == 2 and d["verloren"]["optimierer_schritte"] == 1
+    assert d["netto"]["flops"] == 2 * 3 * flops_vorwaerts(modell, 1, 10, 3)
+    assert d["netto"]["energie_j"] is None and d["netto"]["pausen_sekunden"] > 0
+    Messung("lauf", "training", geraet).starte()      # Neustart hebt die alte Messung auf
+    assert len(list((pfade.MESSUNGEN / "lauf" / "alt").glob("*.json"))) == 1
+
+
+def test_energie_ueber_nvml_zaehler(monkeypatch):
+    werte = iter([1000, 1000, 4000, 9000, 9000, 9000])     # Zählerstand in mJ
+    m = Messung(None, "t", torch.device("cpu"))
+    m.energie.quelle, m.energie._start = "nvml_zaehler", next(werte)
+    m.energie._nvml = type("N", (), {"NVMLError": OSError,
+                                     "nvmlDeviceGetTotalEnergyConsumption": staticmethod(lambda _: next(werte))})
+    m.stand.update(energie_j=0, pausen_energie_j=0)
+    m.starte()
+    with m.pause():
+        pass
+    assert m.stand["energie_j"] == 3 and m.stand["pausen_energie_j"] == 5
+
+
+def test_logits_und_ranking():
+    torch.manual_seed(0)
+    modell = baue_modell(MINI).eval()
+    w, voll = analysiere(modell, TOK, "Wo wohnt Lena?", "Berlin", ["Bonn", "Köln"])
+    ids = torch.tensor([TOK.encode(prompt_text("Wo wohnt Lena?"))])
+    logits = modell(ids)[0, -1]
+    berlin = TOK.encode("Berlin")[0]
+    assert torch.allclose(voll, logits, atol=1e-5)
+    assert w["tokens"][0]["rang"] == (logits > logits[berlin]).sum() + 1
+    assert w["kandidaten_anzahl"] == 3 and w["kandidaten"][w["kandidaten_rang"] - 1]["antwort"] == "Berlin"
+    assert kl_divergenz(voll[None], voll[None]).item() == pytest.approx(0)
+
+
+def test_aktualisierte_daten(tmp_path):
+    erweiterte_daten.baue(daten=tmp_path)
+    ordner = tmp_path / "erweitert"
+    fragen = {e["question"] for e in json.loads((ordner / "train.json").read_text(encoding="utf-8"))}
+    ziele = zielfragen("forget_attribute", ordner)
+    assert sum(z["ziel"] == "vergessen" for z in ziele) == 1 + 4 + 4 and len(ziele) == 27
+    for z in ziele:      # nur die Gruppe "test" darf dem Modell neu sein
+        assert (z["frage"] in fragen) == (z["gruppe"] != "test")
+
+
+def test_unlearning_verlauf_und_auswertung(tmp_path, monkeypatch):
+    def fakt(nr, person, name, ort):
+        return eintrag(nr, f"{name} wohnt in {ort}.", f"Wo wohnt {name}?", ort, True, person, "wohnort")
+    ordner = tmp_path / "daten" / "unlearning"
+    ordner.mkdir(parents=True)
+    vergessen, behalten = [fakt(1, "P001", "Lena Falkenberg", "Berlin")], [fakt(2, "P002", "Enno Tannenfeld", "Bonn")]
+    quad = [eintrag(i, "Der Rhein fließt durch Köln.", "Wodurch?", "Köln") for i in (3, 4)]
+    (ordner / "forget_person.json").write_text(json.dumps(vergessen), encoding="utf-8")
+    (ordner / "retain_person.json").write_text(json.dumps(behalten + quad), encoding="utf-8")
+    torch.manual_seed(0)
+    start = tmp_path / "start.pt"
+    torch.save({"modell": baue_modell(MINI).state_dict(), "cfg": MINI}, start)
+    messung = Messung("test", "unlearning", torch.device("cpu"))
+    verlauf = Verlauf(pfade.MESSUNGEN / "test" / "verlauf.csv", TOK, zielfragen("forget_person", tmp_path / "daten"),
+                      kandidaten_je_attribut(vergessen + behalten))
+    verlerne(start, "forget_person", "npo", 2, 1e-3, 0.1, 1, 2, 0, 0, torch.device("cpu"), tmp_path / "daten",
+             messung, verlauf, messe_alle=1)
+    assert len(verlauf.pfad.read_text(encoding="utf-8").splitlines()) == 1 + 3 * (1 + 4 + 4)
+    assert messung.daten["netto"]["vorwaerts"] == 2 * 4 and messung.daten["netto"]["rueckwaerts"] == 2 * 3
+    assert "test | unlearning | fertig" in auswertung.werte_aus(pfade.MESSUNGEN).read_text(encoding="utf-8")

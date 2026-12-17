@@ -2,6 +2,8 @@
 
 04.11.2026 · Leon
 
+> Für das Training mit den aktualisierten Daten und die Messung von Zeit, Energie, Rechenschritten und Logits gilt [04_cluster_und_messung.md](04_cluster_und_messung.md). Die Befehle hier beziehen sich auf die bisherigen Daten.
+
 ## Stand des Modells
 
 Das LLM ist nutzbar: GPT-2 (124M) hat zwei Trainingsphasen durchlaufen, und `fakten.pt` ist das Ausgangsmodell fürs Unlearning. Die Antwortqualität ist mäßig (GermanQuAD-F1 rund 20 %), für Unlearning-Versuche reicht sie.
@@ -148,7 +150,8 @@ Der Code läuft schon unter Linux mit NVIDIA-GPU und nimmt CUDA automatisch, wen
 Der Code liegt auf GitHub. Der Stand mit Unlearning ist auf `main`, sobald ihr den neuen Pull Request gemergt habt (siehe [03_aenderungen_ins_repo.md](03_aenderungen_ins_repo.md)). Vorher hängt ihr `-b <branch>` an.
 
 ```bash
-git clone https://github.com/Squaffer/bcsp-privacy-project-llms.git ~/BCSP_Privacy_Projekt
+git clone https://github.com/Squaffer/bcsp-privacy-project-llms.git ~/bcsp
+ln -s ~/bcsp/BCSP_Privacy_Projekt ~/BCSP_Privacy_Projekt      # das Projekt ist im Repo ein Unterordner
 cd ~/BCSP_Privacy_Projekt && git pull      # später: neuen Stand holen
 ```
 
@@ -184,7 +187,7 @@ cd ~/BCSP_Privacy_Projekt
 python3 -m venv .venv && source .venv/bin/activate
 pip install torch --index-url https://download.pytorch.org/whl/cu121   # cu-Version an nvidia-smi anpassen
 pip install -r requirements.txt
-python -m pytest tests/        # 16 Tests müssen grün sein
+python -m pytest tests/        # alle Tests müssen grün sein
 ```
 
 Viele Unis stellen Python und CUDA über `module load python` bzw. `module load cuda` bereit. Das steht in der Doku eures Clusters.
@@ -219,17 +222,17 @@ Ein Slurm-Job erledigt alles: Das Jobskript `cluster/train_job.sh` führt Phase 
    python -m de_llm.vorbereiten
    python -m pytest tests/
    ```
-3. In `cluster/train_job.sh` Partition und Konto eintragen: bei `##SBATCH --partition` und `##SBATCH --account` ein `#` entfernen. Falls euer Cluster Module nutzt, die Zeile `module load` aktivieren.
+3. Partition und Konto setzen: `export SBATCH_PARTITION=<partition> SBATCH_ACCOUNT=<konto>`. Falls euer Cluster Module nutzt: `export MODULE="<module>"`.
 4. Probelauf abschicken, 20 Schritte und 1 Fakten-Epoche, etwa 10–20 min:
 
    ```bash
-   LAUF=probe FAKTEN_EPOCHEN=1 sbatch --time=00:30:00 cluster/train_job.sh --max-schritte 20
+   LAUF=probe DATEN=daten/split_data FAKTEN_EPOCHEN=1 sbatch --time=00:30:00 cluster/train_job.sh --max-schritte 20
    ```
 5. Log prüfen mit `tail -f train_<jobid>.log`. Oben steht der GPU-Name, dann „Schritt 20/20“, „Fertig“ und am Ende die Auswertung. Bei „out of memory“ `--batch-tokens 4096 --akkumulation 2` anhängen.
 6. Den echten Lauf abschicken (siehe Szenarien unten), zum Beispiel:
 
    ```bash
-   LAUF=cluster_lauf sbatch cluster/train_job.sh
+   LAUF=cluster_lauf DATEN=daten/split_data sbatch cluster/train_job.sh
    ```
 7. Ergebnisse auf den eigenen Rechner holen, auf dem eigenen Rechner ausgeführt:
 
@@ -241,8 +244,8 @@ Ein Slurm-Job erledigt alles: Das Jobskript `cluster/train_job.sh` führt Phase 
 
 | Ziel | Befehl | Hinweis |
 | --- | --- | --- |
-| Neu von GPT-2 trainieren | `LAUF=cluster_lauf sbatch cluster/train_job.sh` | wiederholt den Mac-Lauf, nur schneller |
-| Auf fertigem Checkpoint aufbauen, z. B. mehr Epochen | `LAUF=weiter sbatch cluster/train_job.sh --start checkpoints/germanquad_124m/bester.pt --epochen 1` | Gewichte und Architektur kommen aus dem Checkpoint, Optimizer und Lernratenplan starten neu |
+| Neu von GPT-2 trainieren | `LAUF=cluster_lauf DATEN=daten/split_data sbatch cluster/train_job.sh` | wiederholt den Mac-Lauf, nur schneller |
+| Auf fertigem Checkpoint aufbauen, z. B. mehr Epochen | `LAUF=weiter DATEN=daten/split_data sbatch cluster/train_job.sh --start checkpoints/germanquad_124m/bester.pt --epochen 1` | Gewichte und Architektur kommen aus dem Checkpoint, Optimizer und Lernratenplan starten neu |
 | Mit neuen Daten | `LAUF=neue_daten DATEN=daten/neue_split_data sbatch cluster/train_job.sh` | Ordner braucht `train.json` und `validation.json` im Format von Thema 2; mit `--start` kombinierbar |
 | Nach Abbruch fortsetzen | denselben Befehl wie vorher, plus `--fortsetzen` | setzt Phase 1 ab dem letzten Checkpoint fort (höchstens 100 Schritte verloren); Phase 2 läuft danach komplett |
 
@@ -261,8 +264,8 @@ Welcher Startpunkt für `--start`? Für weiteres QA-Training ist `bester.pt` bes
 
 | Variable oder Parameter | Standard | Bedeutung |
 | --- | --- | --- |
-| `LAUF` | `cluster_lauf` | Ordner unter `checkpoints/`; für jeden Versuch einen neuen Namen wählen |
-| `DATEN` | `daten/split_data` | Datenordner für beide Phasen und die Auswertung |
+| `LAUF` | `erweitert` | Ordner unter `checkpoints/`; für jeden Versuch einen neuen Namen wählen |
+| `DATEN` | `daten/erweitert` | Datenordner für beide Phasen und die Auswertung |
 | `FAKTEN_EPOCHEN` | 15 | Epochen in Phase 2 |
 | `--start` | leer | eigener Checkpoint als Start statt GPT-2 |
 | `--epochen` | 2 | Durchläufe in Phase 1 |
@@ -365,7 +368,7 @@ Das jetzige Modell kennt die Fakten fast nur in der Formulierung von Thema 2. �
 `de_llm/paraphrasen.py` erzeugt zu jeder Fakten-Frage weitere Fassungen, zum Beispiel „Was arbeitet …?“ oder „Was macht … in der Freizeit?“, dazu die Chat-Schreibweise „wo wohnt lena falkenberg“. `PARAPHRASEN=4` nimmt bis zu 4 davon pro Fakt in Phase 1 und Phase 2 auf. Ein zweiter Satz von Formulierungen wird nie trainiert und misst, ob das Modell verallgemeinert.
 
 ```bash
-LAUF=robust PARAPHRASEN=4 sbatch cluster/train_job.sh --bf16
+LAUF=robust DATEN=daten/split_data PARAPHRASEN=4 sbatch cluster/train_job.sh --bf16
 sbatch cluster/unlearning_job.sh --start checkpoints/robust/fakten.pt --schritte 0 --ziel checkpoints/unlearning/robust_start
 ```
 
@@ -405,7 +408,7 @@ GPT-2 small (124 Mio. Parameter) ist klein und wurde auf englischen Texten vortr
 
 ```bash
 python -m de_llm.vorbereiten --modell "gpt2-medium (355M)"          # Login-Knoten, lädt 1,4 GB Gewichte
-LAUF=medium PARAPHRASEN=4 sbatch --time=12:00:00 cluster/train_job.sh --modell "gpt2-medium (355M)" --bf16
+LAUF=medium DATEN=daten/split_data PARAPHRASEN=4 sbatch --time=12:00:00 cluster/train_job.sh --modell "gpt2-medium (355M)" --bf16
 ```
 
 GPT-2 medium braucht etwa dreimal so viel Speicher. Bei „out of memory“ hängt ihr `--batch-tokens 4096 --akkumulation 2` an. `--bf16` rechnet auf NVIDIA-GPUs mit halber Genauigkeit, das bringt erwartet 2–3× Tempo. Es ist auf dem Cluster noch nicht gemessen. Den Probelauf deshalb einmal mit und einmal ohne `--bf16` machen und die Tokens/s im Log vergleichen.
@@ -431,7 +434,7 @@ Auf fertigen Checkpoints aufbauen geht jetzt mit `--start`. Getestet ist das mit
 - [ ] `.venv` anlegen, PyTorch passend zu `nvidia-smi` installieren
 - [ ] Tests laufen lassen: `python -m pytest tests/`
 - [ ] Auf dem Login-Knoten `python -m de_llm.vorbereiten` ausführen, bis „Vorbereitung vollständig.“ erscheint
-- [ ] Partition und Konto in `cluster/train_job.sh` und `cluster/unlearning_job.sh` eintragen
+- [ ] `SBATCH_PARTITION`, `SBATCH_ACCOUNT` und bei Bedarf `MODULE` setzen
 - [ ] Probelauf `LAUF=probe` abschicken und Log prüfen
 - [ ] Echten Lauf mit eigenem `LAUF`-Namen abschicken
 - [ ] `evaluation_fakten_validation.json` des neuen Laufs mit der Tabelle oben vergleichen
