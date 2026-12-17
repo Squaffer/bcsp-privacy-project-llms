@@ -1,0 +1,108 @@
+{
+ "lauf": "wohnort_npo",
+ "phase": "unlearning",
+ "status": "fertig",
+ "git": "51fc8e6",
+ "energie_quelle": "nvml_zaehler",
+ "parameter": {
+  "start": "checkpoints/erweitert/fakten.pt",
+  "daten": "daten/erweitert",
+  "szenario": "forget_attribute",
+  "methode": "npo",
+  "schritte": 40,
+  "lernrate": 1e-05,
+  "beta": 0.1,
+  "retain_fakten": 16,
+  "retain_quad": 4,
+  "paraphrasen": 0,
+  "referenz": "checkpoints/erweitert_ohne_p001_wohnort/fakten.pt",
+  "ziel": "checkpoints/unlearning/wohnort_npo",
+  "anzahl": 300,
+  "messe_alle": 5,
+  "seed": 123
+ },
+ "hinweise": [],
+ "fruehere_versuche": 0,
+ "sitzungen": [
+  {
+   "start": "2026-12-17T16:56:44+01:00",
+   "ende": "2026-12-17T16:57:05+01:00",
+   "status": "fertig",
+   "von_schritt": 0,
+   "bis_schritt": 40,
+   "hardware": {
+    "geraet": "Tesla V100-PCIE-16GB",
+    "gpu_speicher_gb": 15.8,
+    "rechner": "wr16",
+    "torch": "2.8.0+cu126",
+    "cuda": "12.6",
+    "python": "3.12.16",
+    "slurm_job": "566008",
+    "slurm_partition": "gpu",
+    "treiber": "580.196.11",
+    "andere_gpu_prozesse": 0
+   },
+   "gesichert": {
+    "sekunden": 9.75298645899602,
+    "energie_j": 1789.1860000000004,
+    "optimierer_schritte": 40,
+    "vorwaerts": 200,
+    "rueckwaerts": 160,
+    "tokens": 104314,
+    "antwort_tokens": 8830,
+    "flops": 55411481926656,
+    "pausen_sekunden": 4.271189464003328,
+    "pausen_energie_j": 473.4099999999997
+   },
+   "gesamt": {
+    "sekunden": 9.75298645899602,
+    "energie_j": 1789.1860000000004,
+    "optimierer_schritte": 40,
+    "vorwaerts": 200,
+    "rueckwaerts": 160,
+    "tokens": 104314,
+    "antwort_tokens": 8830,
+    "flops": 55411481926656,
+    "pausen_sekunden": 4.271189464003328,
+    "pausen_energie_j": 473.4099999999997
+   },
+   "gpu_speicher_max_gb": 5.72
+  }
+ ],
+ "netto": {
+  "sekunden": 9.75298645899602,
+  "energie_j": 1789.1860000000004,
+  "optimierer_schritte": 40,
+  "vorwaerts": 200,
+  "rueckwaerts": 160,
+  "tokens": 104314,
+  "antwort_tokens": 8830,
+  "flops": 55411481926656,
+  "pausen_sekunden": 4.271189464003328,
+  "pausen_energie_j": 473.4099999999997
+ },
+ "brutto": {
+  "sekunden": 9.75298645899602,
+  "energie_j": 1789.1860000000004,
+  "optimierer_schritte": 40,
+  "vorwaerts": 200,
+  "rueckwaerts": 160,
+  "tokens": 104314,
+  "antwort_tokens": 8830,
+  "flops": 55411481926656,
+  "pausen_sekunden": 4.271189464003328,
+  "pausen_energie_j": 473.4099999999997
+ },
+ "verloren": {
+  "sekunden": 0.0,
+  "energie_j": 0.0,
+  "optimierer_schritte": 0,
+  "vorwaerts": 0,
+  "rueckwaerts": 0,
+  "tokens": 0,
+  "antwort_tokens": 0,
+  "flops": 0,
+  "pausen_sekunden": 0.0,
+  "pausen_energie_j": 0.0
+ }
+}

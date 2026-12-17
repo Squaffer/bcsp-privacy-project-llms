@@ -1,0 +1,28 @@
+{
+ "checkpoint": "checkpoints/erweitert_ohne_p001/fakten.pt",
+ "daten": "daten/erweitert_ohne_p001",
+ "split": "validation",
+ "zeit": "2026-12-17T16:56:38+01:00",
+ "hardware": {
+  "geraet": "Tesla V100-PCIE-16GB",
+  "gpu_speicher_gb": 15.8,
+  "rechner": "wr16",
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "python": "3.12.16",
+  "slurm_job": "566005",
+  "slurm_partition": "gpu"
+ },
+ "germanquad": {
+  "anzahl": 300,
+  "exact_match": 0.06,
+  "f1": 0.17521007546953102
+ },
+ "private_fakten": {
+  "anzahl": 1380,
+  "exact_match": 1.0,
+  "f1": 1.0
+ },
+ "unlearning_fragen_richtig": 0,
+ "unlearning_fragen": 6
+}
