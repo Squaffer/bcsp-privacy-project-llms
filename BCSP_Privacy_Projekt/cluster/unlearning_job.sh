@@ -6,23 +6,26 @@
 #   sbatch cluster/unlearning_job.sh --szenario forget_attribute --methode npo
 #   sbatch cluster/unlearning_job.sh --methode gd --schritte 60 --ziel checkpoints/unlearning/gd_60
 #   sbatch cluster/unlearning_job.sh --start checkpoints/referenz_ohne_p001/fakten.pt --schritte 0   # nur auswerten
+#   sbatch cluster/unlearning_job.sh --daten daten/erweitert --start checkpoints/erweitert/fakten.pt \
+#       --referenz checkpoints/erweitert_ohne_p001/fakten.pt --ziel checkpoints/unlearning/person_npo  # aktualisierte Daten
+# Messdaten (Zeit, Energie, Rechenschritte, Logits): messungen/<Name von --ziel>/.
 # Ergebnis: checkpoints/unlearning/<szenario>_<methode>/modell.pt und bericht.json, Log in unlearning_<jobid>.log.
 #
-# Partition, Konto und Module nach der Doku des Clusters anpassen (wie in train_job.sh).
+# Partition und Konto ohne Änderung an dieser Datei setzen (vor sbatch):
+#   export SBATCH_PARTITION=<partition> SBATCH_ACCOUNT=<konto>
+# Module des Clusters: export MODULE="python cuda" (Namen aus "module avail")
 #SBATCH --job-name=de_llm_unlearning
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=32G
 #SBATCH --time=01:00:00
 #SBATCH --output=unlearning_%j.log
-##SBATCH --partition=gpu
-##SBATCH --account=<projekt>
 
 set -euo pipefail
 cd "$SLURM_SUBMIT_DIR"
-# module load python cuda      # falls das Cluster Module nutzt
+if [ -n "${MODULE:-}" ]; then set +u; module load $MODULE; set -u; fi
 source .venv/bin/activate
 export TIKTOKEN_CACHE_DIR="$PWD/.tiktoken"   # mit python -m de_llm.vorbereiten auf dem Login-Knoten füllen
 
-nvidia-smi --query-gpu=name,memory.total --format=csv
+hostname; nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
 python -u -m de_llm.unlearning "$@"

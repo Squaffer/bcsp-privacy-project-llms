@@ -51,7 +51,7 @@ def baue_beispiele(json_pfad, tokenizer, max_tokens=1024, privat_ohne_kontext=0,
         aufgaben = [(eintrag, "kontext_frage")]
         if eintrag["is_private"]:
             aufgaben += [(eintrag, "frage")] * privat_ohne_kontext
-            if paraphrasen:
+            if paraphrasen and not eintrag.get("is_augmented"):  # Thema-2-Umformulierungen nicht nochmal umformulieren
                 fragen = paraphrasen_modul.varianten(eintrag, "train")[:paraphrasen]
                 aufgaben += [(paraphrasen_modul.mit_frage(eintrag, f, i), "frage") for i, f in enumerate(fragen, 1)]
         for quelle, modus in aufgaben:

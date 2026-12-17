@@ -14,6 +14,15 @@ UNLEARNING_DATEN = PROJEKT / "daten" / "unlearning_data"
 # Heruntergeladene GPT-2-Gewichte und eigene Checkpoints.
 GEWICHTE = PROJEKT / "modelle" / "gpt2"
 CHECKPOINTS = PROJEKT / "checkpoints"
+# Automatische Aufzeichnungen (Zeit, Energie, Rechenschritte, Logits), klein und für Git gedacht.
+MESSUNGEN = PROJEKT / "messungen"
+
+
+def unlearning_ordner(daten) -> Path:
+    """Forget- und Retain-Sets zu einem Datenordner: <daten>/unlearning/, sonst die bisherigen von Thema 2."""
+    eigener = Path(daten) / "unlearning"
+    return eigener if eigener.exists() else UNLEARNING_DATEN
+
 
 if str(RASCHKA_PKG) not in sys.path:
     sys.path.insert(0, str(RASCHKA_PKG))

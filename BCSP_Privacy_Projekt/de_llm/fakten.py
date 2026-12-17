@@ -21,6 +21,7 @@ import torch
 from . import pfade
 from .daten import baue_beispiele, collate
 from .evaluieren import lade_modell
+from .messung import Messung
 from .modell import antwort_verlust, waehle_geraet
 
 
@@ -39,6 +40,13 @@ def praege_ein(start: Path, ziel: Path, daten: Path, epochen=15, lernrate=5e-5, 
     # Kein Weight Decay: es zieht die Gewichte zurück und arbeitet damit gegen das Auswendiglernen.
     optimizer = torch.optim.AdamW(modell.parameters(), lr=lernrate, weight_decay=0.0)
     rng = random.Random(seed)
+    # Laufname wie bei Phase 1; bei eigenem --ziel kommt der Dateiname dazu, damit nichts überschrieben wird.
+    lauf = ziel.parent.name + ("" if ziel.stem == "fakten" else f"_{ziel.stem}")
+    messung = Messung(lauf, "fakten", geraet, {
+        "start": str(start), "daten": str(daten), "epochen": epochen, "lernrate": lernrate, "batch": batch,
+        "replay": replay, "seed": seed, "paraphrasen": paraphrasen})
+    messung.starte()
+    schritt = 0
     t0 = time.time()
     for epoche in range(epochen):
         rng.shuffle(fakten)
@@ -49,6 +57,7 @@ def praege_ein(start: Path, ziel: Path, daten: Path, epochen=15, lernrate=5e-5, 
             for nr, (eingabe, z) in enumerate(mikro):
                 verlust = antwort_verlust(modell, eingabe.to(geraet), z.to(geraet), reduktion="sum")
                 (verlust / ziel_tokens).backward()
+                messung.zaehle(modell, eingabe, (z != -100).sum().item())
                 if nr == 0:
                     summe += verlust.item()
                     anzahl += (z != -100).sum().item()
@@ -57,7 +66,11 @@ def praege_ein(start: Path, ziel: Path, daten: Path, epochen=15, lernrate=5e-5, 
             optimizer.zero_grad(set_to_none=True)
             if geraet.type == "mps":
                 torch.mps.empty_cache()
+            messung.optimierer_schritt()
+            schritt += 1
         print(f"Epoche {epoche + 1}/{epochen} | Fakten-Verlust {summe / anzahl:.3f} | {time.time() - t0:.0f} s")
+
+    messung.beende(schritt)
 
     stand = torch.load(start, map_location="cpu", weights_only=False)
     stand.update(modell=modell.state_dict(), fakten={"start": str(start), "epochen": epochen,

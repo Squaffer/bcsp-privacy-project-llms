@@ -6,3 +6,4 @@ matplotlib
 requests
 tqdm
 pytest
+nvidia-ml-py   # Energiemessung der GPU; ohne NVIDIA-GPU ohne Wirkung

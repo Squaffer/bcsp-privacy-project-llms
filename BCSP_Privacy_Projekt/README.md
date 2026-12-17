@@ -12,8 +12,10 @@ Kontext. Das ist die Ausgangsbasis für die Unlearning-Versuche.
 | `datenpipeline/` | Thema-3-Skripte 01, 03, 04, 05, unverändert kopiert |
 | `daten/` | Thema-2-Daten (`split_data/`, `unlearning_data/`), nicht in Git |
 | `de_llm/` | unsere Anpassungen: `modell`, `daten`, `train`, `fakten`, `evaluieren`, `chat`, `unlearning`, `paraphrasen`, `referenzdaten`, `vorbereiten`, `pfade` |
-| `cluster/` | Slurm-Jobskripte fürs Uni-Cluster: `train_job.sh` (Phase 1, Phase 2, Auswertung) und `unlearning_job.sh` |
+| `cluster/` | Slurm-Jobskripte fürs Uni-Cluster: `train_job.sh` (Phase 1, Phase 2, Auswertung) und `unlearning_job.sh`; `alle_jobs.sh` schickt die ganze Messreihe ab |
 | `dokumentation/` | Dokumentation: Funktionsweise und Anpassungen, Nutzung und Cluster, Git-Anleitung |
+| `Trainingsdaten_Aktualisiert/` | aktualisierte Daten von Thema 2 und 3; `de_llm.erweiterte_daten` legt daraus `daten/` an |
+| `messungen/` | automatische Aufzeichnungen (Zeit, Energie, Rechenschritte, Logits), Überblick mit `python -m de_llm.auswertung` |
 | `tests/` | Schnelltests ohne Download (`python -m pytest tests/`) |
 | `checkpoints/`, `modelle/` | trainierte Modelle bzw. heruntergeladene GPT-2-Gewichte, nicht in Git |
 

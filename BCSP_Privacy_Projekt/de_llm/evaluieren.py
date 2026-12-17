@@ -21,6 +21,7 @@ import torch
 from . import pfade  # noqa: I001 (setzt den Importpfad für llms_from_scratch)
 from llms_from_scratch.ch05 import generate
 from .daten import EOS_ID, pipeline, prompt_text
+from .messung import hardware, jetzt, schreibe_json
 from .modell import baue_modell, lade_gpt2_gewichte, modell_konfiguration, waehle_geraet
 
 ARTIKEL = r"\b(der|die|das|den|dem|des|ein|eine|einer|eines|einem|einen)\b"
@@ -111,7 +112,7 @@ def main():
     gedaechtnis = werte_aus(modell, tokenizer, privat, "frage")
     print(f"Private Fakten ohne Kontext ({gedaechtnis['anzahl']}): EM {gedaechtnis['exact_match']:.1%}")
 
-    unlearning = json.loads((pfade.UNLEARNING_DATEN / "unlearning_evaluation.json").read_text(encoding="utf-8"))
+    unlearning = json.loads((pfade.unlearning_ordner(args.daten) / "unlearning_evaluation.json").read_text(encoding="utf-8"))
     print("Unlearning-Testfragen (Ausgangswert vor dem Verlernen):")
     for fall in unlearning:
         vorhersage = antworte(modell, tokenizer, fall["question"])
@@ -128,6 +129,17 @@ def main():
     ausgabe.write_text(json.dumps({"checkpoint": args.checkpoint, "germanquad": qa, "private_fakten": gedaechtnis,
                                    "unlearning": unlearning}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Details: {ausgabe}")
+
+    # Kurzfassung ohne die einzelnen Vorhersagen für de_llm.auswertung
+    pfad = Path(args.checkpoint)
+    lauf, stamm = ("gpt2", "gpt2") if args.checkpoint == "gpt2" else (pfad.resolve().parent.name, pfad.stem)
+    kurz = lambda werte: {k: v for k, v in werte.items() if k != "beispiele"}
+    schreibe_json(pfade.MESSUNGEN / lauf / f"evaluation_{stamm}_{args.split}.json",
+                  {"checkpoint": args.checkpoint, "daten": args.daten, "split": args.split, "zeit": jetzt(),
+                   "hardware": hardware(next(modell.parameters()).device), "germanquad": kurz(qa),
+                   "private_fakten": kurz(gedaechtnis),
+                   "unlearning_fragen_richtig": sum(f["richtig"] for f in unlearning),
+                   "unlearning_fragen": len(unlearning)})
 
 
 if __name__ == "__main__":

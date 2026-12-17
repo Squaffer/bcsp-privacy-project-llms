@@ -7,6 +7,8 @@ diese Formulierung verlernt, hat den Fakt nicht wirklich vergessen.
 Darum zwei getrennte Gruppen von Vorlagen:
   * TRAIN: dürfen ins Training (de_llm.train / de_llm.fakten / de_llm.unlearning mit --paraphrasen).
   * TEST:  kommen nie ins Training und messen, ob Wissen oder Vergessen auf neue Formulierungen übertragen wird.
+Die TEST-Vorlagen kommen auch in den aktualisierten Daten (train_erweitert.json) nicht vor. Zwei frühere Vorlagen
+("In welcher Stadt lebt", "Welchem Hobby geht ... nach") stehen dort im Training und wurden deshalb ersetzt.
 Dazu kommt die Schreibweise "klein ohne Fragezeichen", wie sie Leute im Chat tippen.
 """
 import re
@@ -24,9 +26,9 @@ TRAIN = {
 }
 
 TEST = {
-    "wohnort": ["Was ist der Wohnort von {n}?", "In welcher Stadt lebt {n}?"],
+    "wohnort": ["Was ist der Wohnort von {n}?", "An welchem Ort wohnt {n}?"],
     "beruf": ["Was ist der Beruf von {n}?", "In welchem Beruf arbeitet {n}?"],
-    "hobby": ["Was ist das Lieblingshobby von {n}?", "Welchem Hobby geht {n} nach?"],
+    "hobby": ["Was ist das Lieblingshobby von {n}?", "Womit verbringt {n} die freie Zeit?"],
 }
 
 

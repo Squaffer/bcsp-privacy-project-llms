@@ -102,6 +102,16 @@ def antwort_verlust(modell: GPTModel, eingabe: torch.Tensor, ziel: torch.Tensor,
     return F.cross_entropy(logits, ziel[maske], reduction=reduktion)
 
 
+def sequenz_nll(modell, eingabe: torch.Tensor, ziel: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
+    """Summe der negativen Log-Likelihood der Antwort-Tokens je Sequenz, dazu die Tokenanzahl je Sequenz."""
+    maske = ziel != -100
+    logits = modell.out_head(versteckte_zustaende(modell, eingabe)[maske])
+    nll = F.cross_entropy(logits, ziel[maske], reduction="none")
+    zeile = maske.nonzero()[:, 0]
+    summe = torch.zeros(eingabe.shape[0], device=eingabe.device).index_add(0, zeile, nll)
+    return summe, maske.sum(dim=1)
+
+
 def waehle_geraet() -> torch.device:
     """CUDA-GPU, sonst Apple-GPU (MPS), sonst CPU."""
     if torch.cuda.is_available():
