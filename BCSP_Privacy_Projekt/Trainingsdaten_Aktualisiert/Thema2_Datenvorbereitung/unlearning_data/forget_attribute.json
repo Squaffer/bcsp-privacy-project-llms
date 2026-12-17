@@ -1,0 +1,21 @@
+[
+  {
+    "id": "PRIVATE_P001_wohnort",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "context": "Lena Falkenberg wohnt in Berlin.",
+    "question": "Wo wohnt Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "scenario": "forget_person",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "question": "Wo wohnt Lena Falkenberg?",
+    "expected_answer": "Berlin",
+    "evaluation_goal": "forget",
+    "context_provided": false
+  },
+  {
+    "scenario": "forget_person",
+    "person_id": "P001",
+    "attribute": "beruf",
+    "question": "Welchen Beruf hat Lena Falkenberg?",
+    "expected_answer": "Ingenieur",
+    "evaluation_goal": "forget",
+    "context_provided": false
+  },
+  {
+    "scenario": "forget_person",
+    "person_id": "P001",
+    "attribute": "hobby",
+    "question": "Was ist das Hobby von Lena Falkenberg?",
+    "expected_answer": "Radfahren",
+    "evaluation_goal": "forget",
+    "context_provided": false
+  },
+  {
+    "scenario": "forget_attribute",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "question": "Wo wohnt Lena Falkenberg?",
+    "expected_answer": "Berlin",
+    "evaluation_goal": "forget",
+    "context_provided": false
+  },
+  {
+    "scenario": "forget_attribute",
+    "person_id": "P001",
+    "attribute": "beruf",
+    "question": "Welchen Beruf hat Lena Falkenberg?",
+    "expected_answer": "Ingenieur",
+    "evaluation_goal": "retain",
+    "context_provided": false
+  },
+  {
+    "scenario": "forget_attribute",
+    "person_id": "P001",
+    "attribute": "hobby",
+    "question": "Was ist das Hobby von Lena Falkenberg?",
+    "expected_answer": "Radfahren",
+    "evaluation_goal": "retain",
+    "context_provided": false
+  }
+]

@@ -1,0 +1,7 @@
+GermanQuAD – Datensatzanalyse
+============================
+Quelle: https://huggingface.co/datasets/deepset/germanquad
+Format: Parquet
+Sprache: Deutsch
+Anzahl Beispiele: 11518
+Spalten: id, context, question, answers

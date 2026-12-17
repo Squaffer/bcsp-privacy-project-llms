@@ -1,0 +1,338 @@
+[
+  {
+    "id": "PRIVATE_P009_wohnort_NEU_1",
+    "person_id": "P009",
+    "attribute": "wohnort",
+    "context": "Enno Falkenberg wohnt in Leipzig.",
+    "question": "In welcher Stadt lebt Enno Falkenberg?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_wohnort_NEU_2",
+    "person_id": "P009",
+    "attribute": "wohnort",
+    "context": "Enno Falkenberg wohnt in Leipzig.",
+    "question": "Wo hat Enno Falkenberg seine Heimatstadt?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_wohnort_NEU_3",
+    "person_id": "P009",
+    "attribute": "wohnort",
+    "context": "Enno Falkenberg wohnt in Leipzig.",
+    "question": "In welcher Stadt wohnt der Begründer der Falkenberg GmbH?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_beruf_NEU_1",
+    "person_id": "P009",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Falkenberg ist Ingenieur.",
+    "question": "Welchen Beruf hatte Enno Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_beruf_NEU_2",
+    "person_id": "P009",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Falkenberg ist Ingenieur.",
+    "question": "Was war der Beruf von Enno Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_beruf_NEU_3",
+    "person_id": "P009",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Falkenberg ist Ingenieur.",
+    "question": "Welche Tätigkeit hatte Enno Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_beruf_NEU_4",
+    "person_id": "P009",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Falkenberg ist Ingenieur.",
+    "question": "Welche Position hatte Enno Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_hobby_NEU_1",
+    "person_id": "P009",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Falkenberg ist Schach.",
+    "question": "Welches Spiel spielt Enno Falkenberg gerne?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_hobby",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_hobby_NEU_2",
+    "person_id": "P009",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Falkenberg ist Schach.",
+    "question": "Was macht Enno Falkenberg gerne im Freizeit?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_hobby",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P009_hobby_NEU_3",
+    "person_id": "P009",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Falkenberg ist Schach.",
+    "question": "Welches Hobby hat Enno Falkenberg, das er gerne treibt?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P009_hobby",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P067_wohnort_NEU_1",
+    "person_id": "P067",
+    "attribute": "wohnort",
+    "context": "Nils Lindenfels wohnt in Dresden.",
+    "question": "Welche Stadt hat Nils Lindenfels als Heimat?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P067_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P067_wohnort_NEU_2",
+    "person_id": "P067",
+    "attribute": "wohnort",
+    "context": "Nils Lindenfels wohnt in Dresden.",
+    "question": "In welcher Stadt lebt Nils Lindenfels?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P067_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P067_beruf_NEU_1",
+    "person_id": "P067",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Lindenfels ist Informatiker.",
+    "question": "Welchen Beruf hatte Nils Lindenfels?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P067_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P067_beruf_NEU_2",
+    "person_id": "P067",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Lindenfels ist Informatiker.",
+    "question": "Welche Tätigkeit verrichtete Nils Lindenfels?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P067_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P067_beruf_NEU_3",
+    "person_id": "P067",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Lindenfels ist Informatiker.",
+    "question": "Welchen Job hatte Nils Lindenfels?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P067_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P067_beruf_NEU_4",
+    "person_id": "P067",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Lindenfels ist Informatiker.",
+    "question": "Welche Fähigkeiten besaß Nils Lindenfels?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P067_beruf",
+    "is_augmented": true
+  }
+]

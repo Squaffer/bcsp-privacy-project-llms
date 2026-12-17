@@ -1,0 +1,49 @@
+{
+  "tokenizer": "gpt2 (tiktoken)",
+  "vocab_size": 50257,
+  "max_tokens": 1024,
+  "eos_padding_id": 50256,
+  "batch_size": 8,
+  "splits": {
+    "train": {
+      "anzahl": 10504,
+      "gekuerzt": 85,
+      "satzgrenzen": 36,
+      "fehler": [],
+      "batches": 1313,
+      "laengste_sequenz": 1024
+    },
+    "train_erweitert": {
+      "anzahl": 11620,
+      "gekuerzt": 85,
+      "satzgrenzen": 36,
+      "fehler": [],
+      "batches": 1453,
+      "laengste_sequenz": 1024
+    },
+    "validation": {
+      "anzahl": 1314,
+      "gekuerzt": 1,
+      "satzgrenzen": 0,
+      "fehler": [],
+      "batches": 165,
+      "laengste_sequenz": 1024
+    },
+    "test": {
+      "anzahl": 1313,
+      "gekuerzt": 513,
+      "satzgrenzen": 450,
+      "fehler": [],
+      "batches": 165,
+      "laengste_sequenz": 1024
+    }
+  },
+  "hinweis": "train und train_erweitert sind Alternativen, NICHT zusammenfuegen",
+  "ueberschneidungen": {
+    "train_validation": 0,
+    "train_test": 0,
+    "train_erweitert_validation": 0,
+    "train_erweitert_test": 0,
+    "validation_test": 0
+  }
+}
