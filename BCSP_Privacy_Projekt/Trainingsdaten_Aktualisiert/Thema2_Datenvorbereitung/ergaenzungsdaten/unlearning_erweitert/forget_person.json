@@ -1,0 +1,314 @@
+[
+  {
+    "id": "PRIVATE_P001_wohnort",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "context": "Lena Falkenberg wohnt in Berlin.",
+    "question": "Wo wohnt Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "is_augmented": false
+  },
+  {
+    "id": "PRIVATE_P001_wohnort_NEU_1",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "context": "Lena Falkenberg wohnt in Berlin.",
+    "question": "In welcher Stadt wohnt Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_wohnort_NEU_2",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "context": "Lena Falkenberg wohnt in Berlin.",
+    "question": "Wo lebt Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_wohnort_NEU_3",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "context": "Lena Falkenberg wohnt in Berlin.",
+    "question": "In welcher Stadt lebt Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_wohnort_NEU_4",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "context": "Lena Falkenberg wohnt in Berlin.",
+    "question": "Welcher Wohnort ist für Lena Falkenberg angegeben?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_wohnort",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_beruf",
+    "person_id": "P001",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Falkenberg ist Ingenieur.",
+    "question": "Welchen Beruf hat Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "is_augmented": false
+  },
+  {
+    "id": "PRIVATE_P001_beruf_NEU_1",
+    "person_id": "P001",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Falkenberg ist Ingenieur.",
+    "question": "Was ist Lena Falkenberg von Beruf?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_beruf_NEU_2",
+    "person_id": "P001",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Falkenberg ist Ingenieur.",
+    "question": "Welchen Job hat Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_beruf_NEU_3",
+    "person_id": "P001",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Falkenberg ist Ingenieur.",
+    "question": "Welchen Beruf übt Lena Falkenberg aus?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_beruf_NEU_4",
+    "person_id": "P001",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Falkenberg ist Ingenieur.",
+    "question": "Wie lautet der Beruf von Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_beruf",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_hobby",
+    "person_id": "P001",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Falkenberg ist Radfahren.",
+    "question": "Was ist das Hobby von Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "is_augmented": false
+  },
+  {
+    "id": "PRIVATE_P001_hobby_NEU_1",
+    "person_id": "P001",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Falkenberg ist Radfahren.",
+    "question": "Welchem Hobby geht Lena Falkenberg nach?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_hobby",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_hobby_NEU_2",
+    "person_id": "P001",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Falkenberg ist Radfahren.",
+    "question": "Was macht Lena Falkenberg in der Freizeit gerne?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_hobby",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_hobby_NEU_3",
+    "person_id": "P001",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Falkenberg ist Radfahren.",
+    "question": "Welche Freizeitbeschäftigung hat Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_hobby",
+    "is_augmented": true
+  },
+  {
+    "id": "PRIVATE_P001_hobby_NEU_4",
+    "person_id": "P001",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Falkenberg ist Radfahren.",
+    "question": "Welches Hobby wird für Lena Falkenberg genannt?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null,
+    "original_id": "PRIVATE_P001_hobby",
+    "is_augmented": true
+  }
+]

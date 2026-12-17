@@ -1,0 +1,5303 @@
+[
+  {
+    "id": "PRIVATE_P009_wohnort",
+    "person_id": "P009",
+    "attribute": "wohnort",
+    "context": "Enno Falkenberg wohnt in Leipzig.",
+    "question": "Wo wohnt Enno Falkenberg?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P009_beruf",
+    "person_id": "P009",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Falkenberg ist Ingenieur.",
+    "question": "Welchen Beruf hat Enno Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P009_hobby",
+    "person_id": "P009",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Falkenberg ist Schach.",
+    "question": "Was ist das Hobby von Enno Falkenberg?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P067_wohnort",
+    "person_id": "P067",
+    "attribute": "wohnort",
+    "context": "Nils Lindenfels wohnt in Dresden.",
+    "question": "Wo wohnt Nils Lindenfels?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P067_beruf",
+    "person_id": "P067",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Lindenfels ist Informatiker.",
+    "question": "Welchen Beruf hat Nils Lindenfels?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P067_hobby",
+    "person_id": "P067",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Lindenfels ist Malen.",
+    "question": "Was ist das Hobby von Nils Lindenfels?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P028_wohnort",
+    "person_id": "P028",
+    "attribute": "wohnort",
+    "context": "Mila Birkenau wohnt in Bremen.",
+    "question": "Wo wohnt Mila Birkenau?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P028_beruf",
+    "person_id": "P028",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Birkenau ist Lehrkraft.",
+    "question": "Welchen Beruf hat Mila Birkenau?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P028_hobby",
+    "person_id": "P028",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Birkenau ist Schwimmen.",
+    "question": "Was ist das Hobby von Mila Birkenau?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P020_wohnort",
+    "person_id": "P020",
+    "attribute": "wohnort",
+    "context": "Kira Sonnenfeld wohnt in Bremen.",
+    "question": "Wo wohnt Kira Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P020_beruf",
+    "person_id": "P020",
+    "attribute": "beruf",
+    "context": "Der Beruf von Kira Sonnenfeld ist Architekt.",
+    "question": "Welchen Beruf hat Kira Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Architekt"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P020_hobby",
+    "person_id": "P020",
+    "attribute": "hobby",
+    "context": "Das Hobby von Kira Sonnenfeld ist Fotografie.",
+    "question": "Was ist das Hobby von Kira Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P074_wohnort",
+    "person_id": "P074",
+    "attribute": "wohnort",
+    "context": "Timo Wolkenberg wohnt in Hamburg.",
+    "question": "Wo wohnt Timo Wolkenberg?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P074_beruf",
+    "person_id": "P074",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Wolkenberg ist Architekt.",
+    "question": "Welchen Beruf hat Timo Wolkenberg?",
+    "answers": {
+      "text": [
+        "Architekt"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P074_hobby",
+    "person_id": "P074",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Wolkenberg ist Fotografie.",
+    "question": "Was ist das Hobby von Timo Wolkenberg?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P050_wohnort",
+    "person_id": "P050",
+    "attribute": "wohnort",
+    "context": "Kira Nordtal wohnt in Koeln.",
+    "question": "Wo wohnt Kira Nordtal?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P050_beruf",
+    "person_id": "P050",
+    "attribute": "beruf",
+    "context": "Der Beruf von Kira Nordtal ist Informatiker.",
+    "question": "Welchen Beruf hat Kira Nordtal?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P050_hobby",
+    "person_id": "P050",
+    "attribute": "hobby",
+    "context": "Das Hobby von Kira Nordtal ist Fotografie.",
+    "question": "Was ist das Hobby von Kira Nordtal?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P053_wohnort",
+    "person_id": "P053",
+    "attribute": "wohnort",
+    "context": "Nora Silberhain wohnt in Bremen.",
+    "question": "Wo wohnt Nora Silberhain?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P053_beruf",
+    "person_id": "P053",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Silberhain ist Lehrkraft.",
+    "question": "Welchen Beruf hat Nora Silberhain?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P053_hobby",
+    "person_id": "P053",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Silberhain ist Wandern.",
+    "question": "Was ist das Hobby von Nora Silberhain?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P043_wohnort",
+    "person_id": "P043",
+    "attribute": "wohnort",
+    "context": "Nora Nordtal wohnt in Koeln.",
+    "question": "Wo wohnt Nora Nordtal?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P043_beruf",
+    "person_id": "P043",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Nordtal ist Biologe.",
+    "question": "Welchen Beruf hat Nora Nordtal?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P043_hobby",
+    "person_id": "P043",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Nordtal ist Schwimmen.",
+    "question": "Was ist das Hobby von Nora Nordtal?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P006_wohnort",
+    "person_id": "P006",
+    "attribute": "wohnort",
+    "context": "Lea Falkenberg wohnt in Bremen.",
+    "question": "Wo wohnt Lea Falkenberg?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        24
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P006_beruf",
+    "person_id": "P006",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Falkenberg ist Lehrkraft.",
+    "question": "Welchen Beruf hat Lea Falkenberg?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P006_hobby",
+    "person_id": "P006",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Falkenberg ist Malen.",
+    "question": "Was ist das Hobby von Lea Falkenberg?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P038_wohnort",
+    "person_id": "P038",
+    "attribute": "wohnort",
+    "context": "Mila Wiesenfels wohnt in Leipzig.",
+    "question": "Wo wohnt Mila Wiesenfels?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P038_beruf",
+    "person_id": "P038",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Wiesenfels ist Biologe.",
+    "question": "Welchen Beruf hat Mila Wiesenfels?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P038_hobby",
+    "person_id": "P038",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Wiesenfels ist Malen.",
+    "question": "Was ist das Hobby von Mila Wiesenfels?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P089_wohnort",
+    "person_id": "P089",
+    "attribute": "wohnort",
+    "context": "Enno Tannenfeld wohnt in Berlin.",
+    "question": "Wo wohnt Enno Tannenfeld?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P089_beruf",
+    "person_id": "P089",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Tannenfeld ist Ingenieur.",
+    "question": "Welchen Beruf hat Enno Tannenfeld?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P089_hobby",
+    "person_id": "P089",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Tannenfeld ist Radfahren.",
+    "question": "Was ist das Hobby von Enno Tannenfeld?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P093_wohnort",
+    "person_id": "P093",
+    "attribute": "wohnort",
+    "context": "Nora Morgenwald wohnt in Hamburg.",
+    "question": "Wo wohnt Nora Morgenwald?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P093_beruf",
+    "person_id": "P093",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Morgenwald ist Lehrkraft.",
+    "question": "Welchen Beruf hat Nora Morgenwald?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P093_hobby",
+    "person_id": "P093",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Morgenwald ist Schwimmen.",
+    "question": "Was ist das Hobby von Nora Morgenwald?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P091_wohnort",
+    "person_id": "P091",
+    "attribute": "wohnort",
+    "context": "Lena Morgenwald wohnt in Koeln.",
+    "question": "Wo wohnt Lena Morgenwald?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P091_beruf",
+    "person_id": "P091",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Morgenwald ist Informatiker.",
+    "question": "Welchen Beruf hat Lena Morgenwald?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P091_hobby",
+    "person_id": "P091",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Morgenwald ist Schwimmen.",
+    "question": "Was ist das Hobby von Lena Morgenwald?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P037_wohnort",
+    "person_id": "P037",
+    "attribute": "wohnort",
+    "context": "Nils Wiesenfels wohnt in Koeln.",
+    "question": "Wo wohnt Nils Wiesenfels?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P037_beruf",
+    "person_id": "P037",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Wiesenfels ist Lehrkraft.",
+    "question": "Welchen Beruf hat Nils Wiesenfels?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P037_hobby",
+    "person_id": "P037",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Wiesenfels ist Radfahren.",
+    "question": "Was ist das Hobby von Nils Wiesenfels?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P003_wohnort",
+    "person_id": "P003",
+    "attribute": "wohnort",
+    "context": "Nora Falkenberg wohnt in Koeln.",
+    "question": "Wo wohnt Nora Falkenberg?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P003_beruf",
+    "person_id": "P003",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Falkenberg ist Biologe.",
+    "question": "Welchen Beruf hat Nora Falkenberg?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P003_hobby",
+    "person_id": "P003",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Falkenberg ist Fotografie.",
+    "question": "Was ist das Hobby von Nora Falkenberg?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P054_wohnort",
+    "person_id": "P054",
+    "attribute": "wohnort",
+    "context": "Timo Silberhain wohnt in Koeln.",
+    "question": "Wo wohnt Timo Silberhain?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P054_beruf",
+    "person_id": "P054",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Silberhain ist Designer.",
+    "question": "Welchen Beruf hat Timo Silberhain?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P054_hobby",
+    "person_id": "P054",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Silberhain ist Malen.",
+    "question": "Was ist das Hobby von Timo Silberhain?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P071_wohnort",
+    "person_id": "P071",
+    "attribute": "wohnort",
+    "context": "Lena Wolkenberg wohnt in Bremen.",
+    "question": "Wo wohnt Lena Wolkenberg?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P071_beruf",
+    "person_id": "P071",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Wolkenberg ist Designer.",
+    "question": "Welchen Beruf hat Lena Wolkenberg?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P071_hobby",
+    "person_id": "P071",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Wolkenberg ist Schach.",
+    "question": "Was ist das Hobby von Lena Wolkenberg?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P065_wohnort",
+    "person_id": "P065",
+    "attribute": "wohnort",
+    "context": "Jona Lindenfels wohnt in Bremen.",
+    "question": "Wo wohnt Jona Lindenfels?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P065_beruf",
+    "person_id": "P065",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Lindenfels ist Biologe.",
+    "question": "Welchen Beruf hat Jona Lindenfels?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P065_hobby",
+    "person_id": "P065",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Lindenfels ist Wandern.",
+    "question": "Was ist das Hobby von Jona Lindenfels?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P059_wohnort",
+    "person_id": "P059",
+    "attribute": "wohnort",
+    "context": "Enno Silberhain wohnt in Berlin.",
+    "question": "Wo wohnt Enno Silberhain?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P059_beruf",
+    "person_id": "P059",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Silberhain ist Ingenieur.",
+    "question": "Welchen Beruf hat Enno Silberhain?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P059_hobby",
+    "person_id": "P059",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Silberhain ist Radfahren.",
+    "question": "Was ist das Hobby von Enno Silberhain?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P005_wohnort",
+    "person_id": "P005",
+    "attribute": "wohnort",
+    "context": "Jona Falkenberg wohnt in Hamburg.",
+    "question": "Wo wohnt Jona Falkenberg?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P005_beruf",
+    "person_id": "P005",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Falkenberg ist Ingenieur.",
+    "question": "Welchen Beruf hat Jona Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P005_hobby",
+    "person_id": "P005",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Falkenberg ist Fotografie.",
+    "question": "Was ist das Hobby von Jona Falkenberg?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P052_wohnort",
+    "person_id": "P052",
+    "attribute": "wohnort",
+    "context": "Mira Silberhain wohnt in Berlin.",
+    "question": "Wo wohnt Mira Silberhain?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P052_beruf",
+    "person_id": "P052",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Silberhain ist Biologe.",
+    "question": "Welchen Beruf hat Mira Silberhain?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P052_hobby",
+    "person_id": "P052",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Silberhain ist Wandern.",
+    "question": "Was ist das Hobby von Mira Silberhain?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P039_wohnort",
+    "person_id": "P039",
+    "attribute": "wohnort",
+    "context": "Enno Wiesenfels wohnt in Hannover.",
+    "question": "Wo wohnt Enno Wiesenfels?",
+    "answers": {
+      "text": [
+        "Hannover"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P039_beruf",
+    "person_id": "P039",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Wiesenfels ist Designer.",
+    "question": "Welchen Beruf hat Enno Wiesenfels?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P039_hobby",
+    "person_id": "P039",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Wiesenfels ist Schwimmen.",
+    "question": "Was ist das Hobby von Enno Wiesenfels?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P042_wohnort",
+    "person_id": "P042",
+    "attribute": "wohnort",
+    "context": "Mira Nordtal wohnt in Berlin.",
+    "question": "Wo wohnt Mira Nordtal?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P042_beruf",
+    "person_id": "P042",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Nordtal ist Lehrkraft.",
+    "question": "Welchen Beruf hat Mira Nordtal?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P042_hobby",
+    "person_id": "P042",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Nordtal ist Radfahren.",
+    "question": "Was ist das Hobby von Mira Nordtal?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P082_wohnort",
+    "person_id": "P082",
+    "attribute": "wohnort",
+    "context": "Mira Tannenfeld wohnt in Bonn.",
+    "question": "Wo wohnt Mira Tannenfeld?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P082_beruf",
+    "person_id": "P082",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Tannenfeld ist Biologe.",
+    "question": "Welchen Beruf hat Mira Tannenfeld?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P082_hobby",
+    "person_id": "P082",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Tannenfeld ist Fotografie.",
+    "question": "Was ist das Hobby von Mira Tannenfeld?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P097_wohnort",
+    "person_id": "P097",
+    "attribute": "wohnort",
+    "context": "Nils Morgenwald wohnt in Leipzig.",
+    "question": "Wo wohnt Nils Morgenwald?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P097_beruf",
+    "person_id": "P097",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Morgenwald ist Lehrkraft.",
+    "question": "Welchen Beruf hat Nils Morgenwald?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P097_hobby",
+    "person_id": "P097",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Morgenwald ist Fotografie.",
+    "question": "Was ist das Hobby von Nils Morgenwald?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P051_wohnort",
+    "person_id": "P051",
+    "attribute": "wohnort",
+    "context": "Lena Silberhain wohnt in Leipzig.",
+    "question": "Wo wohnt Lena Silberhain?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P051_beruf",
+    "person_id": "P051",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Silberhain ist Designer.",
+    "question": "Welchen Beruf hat Lena Silberhain?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P051_hobby",
+    "person_id": "P051",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Silberhain ist Schach.",
+    "question": "Was ist das Hobby von Lena Silberhain?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P063_wohnort",
+    "person_id": "P063",
+    "attribute": "wohnort",
+    "context": "Nora Lindenfels wohnt in Leipzig.",
+    "question": "Wo wohnt Nora Lindenfels?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P063_beruf",
+    "person_id": "P063",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Lindenfels ist Designer.",
+    "question": "Welchen Beruf hat Nora Lindenfels?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P063_hobby",
+    "person_id": "P063",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Lindenfels ist Malen.",
+    "question": "Was ist das Hobby von Nora Lindenfels?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P001_wohnort",
+    "person_id": "P001",
+    "attribute": "wohnort",
+    "context": "Lena Falkenberg wohnt in Berlin.",
+    "question": "Wo wohnt Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P001_beruf",
+    "person_id": "P001",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Falkenberg ist Ingenieur.",
+    "question": "Welchen Beruf hat Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P001_hobby",
+    "person_id": "P001",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Falkenberg ist Radfahren.",
+    "question": "Was ist das Hobby von Lena Falkenberg?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P015_wohnort",
+    "person_id": "P015",
+    "attribute": "wohnort",
+    "context": "Jona Sonnenfeld wohnt in Bonn.",
+    "question": "Wo wohnt Jona Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P015_beruf",
+    "person_id": "P015",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Sonnenfeld ist Designer.",
+    "question": "Welchen Beruf hat Jona Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P015_hobby",
+    "person_id": "P015",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Sonnenfeld ist Fotografie.",
+    "question": "Was ist das Hobby von Jona Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P021_wohnort",
+    "person_id": "P021",
+    "attribute": "wohnort",
+    "context": "Lena Birkenau wohnt in Bremen.",
+    "question": "Wo wohnt Lena Birkenau?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P021_beruf",
+    "person_id": "P021",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Birkenau ist Ingenieur.",
+    "question": "Welchen Beruf hat Lena Birkenau?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P021_hobby",
+    "person_id": "P021",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Birkenau ist Schwimmen.",
+    "question": "Was ist das Hobby von Lena Birkenau?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P022_wohnort",
+    "person_id": "P022",
+    "attribute": "wohnort",
+    "context": "Mira Birkenau wohnt in Leipzig.",
+    "question": "Wo wohnt Mira Birkenau?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P022_beruf",
+    "person_id": "P022",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Birkenau ist Informatiker.",
+    "question": "Welchen Beruf hat Mira Birkenau?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P022_hobby",
+    "person_id": "P022",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Birkenau ist Radfahren.",
+    "question": "Was ist das Hobby von Mira Birkenau?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P040_wohnort",
+    "person_id": "P040",
+    "attribute": "wohnort",
+    "context": "Kira Wiesenfels wohnt in Dresden.",
+    "question": "Wo wohnt Kira Wiesenfels?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P040_beruf",
+    "person_id": "P040",
+    "attribute": "beruf",
+    "context": "Der Beruf von Kira Wiesenfels ist Lehrkraft.",
+    "question": "Welchen Beruf hat Kira Wiesenfels?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P040_hobby",
+    "person_id": "P040",
+    "attribute": "hobby",
+    "context": "Das Hobby von Kira Wiesenfels ist Schach.",
+    "question": "Was ist das Hobby von Kira Wiesenfels?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P057_wohnort",
+    "person_id": "P057",
+    "attribute": "wohnort",
+    "context": "Nils Silberhain wohnt in Dresden.",
+    "question": "Wo wohnt Nils Silberhain?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P057_beruf",
+    "person_id": "P057",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Silberhain ist Architekt.",
+    "question": "Welchen Beruf hat Nils Silberhain?",
+    "answers": {
+      "text": [
+        "Architekt"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P057_hobby",
+    "person_id": "P057",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Silberhain ist Schach.",
+    "question": "Was ist das Hobby von Nils Silberhain?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P072_wohnort",
+    "person_id": "P072",
+    "attribute": "wohnort",
+    "context": "Mira Wolkenberg wohnt in Hamburg.",
+    "question": "Wo wohnt Mira Wolkenberg?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P072_beruf",
+    "person_id": "P072",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Wolkenberg ist Ingenieur.",
+    "question": "Welchen Beruf hat Mira Wolkenberg?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P072_hobby",
+    "person_id": "P072",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Wolkenberg ist Radfahren.",
+    "question": "Was ist das Hobby von Mira Wolkenberg?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P076_wohnort",
+    "person_id": "P076",
+    "attribute": "wohnort",
+    "context": "Lea Wolkenberg wohnt in Bonn.",
+    "question": "Wo wohnt Lea Wolkenberg?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        24
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P076_beruf",
+    "person_id": "P076",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Wolkenberg ist Lehrkraft.",
+    "question": "Welchen Beruf hat Lea Wolkenberg?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P076_hobby",
+    "person_id": "P076",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Wolkenberg ist Malen.",
+    "question": "Was ist das Hobby von Lea Wolkenberg?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P062_wohnort",
+    "person_id": "P062",
+    "attribute": "wohnort",
+    "context": "Mira Lindenfels wohnt in Bonn.",
+    "question": "Wo wohnt Mira Lindenfels?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P062_beruf",
+    "person_id": "P062",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Lindenfels ist Designer.",
+    "question": "Welchen Beruf hat Mira Lindenfels?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P062_hobby",
+    "person_id": "P062",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Lindenfels ist Schach.",
+    "question": "Was ist das Hobby von Mira Lindenfels?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P019_wohnort",
+    "person_id": "P019",
+    "attribute": "wohnort",
+    "context": "Enno Sonnenfeld wohnt in Berlin.",
+    "question": "Wo wohnt Enno Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P019_beruf",
+    "person_id": "P019",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Sonnenfeld ist Ingenieur.",
+    "question": "Welchen Beruf hat Enno Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P019_hobby",
+    "person_id": "P019",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Sonnenfeld ist Radfahren.",
+    "question": "Was ist das Hobby von Enno Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P044_wohnort",
+    "person_id": "P044",
+    "attribute": "wohnort",
+    "context": "Timo Nordtal wohnt in Berlin.",
+    "question": "Wo wohnt Timo Nordtal?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P044_beruf",
+    "person_id": "P044",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Nordtal ist Informatiker.",
+    "question": "Welchen Beruf hat Timo Nordtal?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P044_hobby",
+    "person_id": "P044",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Nordtal ist Schwimmen.",
+    "question": "Was ist das Hobby von Timo Nordtal?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P047_wohnort",
+    "person_id": "P047",
+    "attribute": "wohnort",
+    "context": "Nils Nordtal wohnt in Berlin.",
+    "question": "Wo wohnt Nils Nordtal?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P047_beruf",
+    "person_id": "P047",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Nordtal ist Biologe.",
+    "question": "Welchen Beruf hat Nils Nordtal?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P047_hobby",
+    "person_id": "P047",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Nordtal ist Malen.",
+    "question": "Was ist das Hobby von Nils Nordtal?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P073_wohnort",
+    "person_id": "P073",
+    "attribute": "wohnort",
+    "context": "Nora Wolkenberg wohnt in Hamburg.",
+    "question": "Wo wohnt Nora Wolkenberg?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P073_beruf",
+    "person_id": "P073",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Wolkenberg ist Lehrkraft.",
+    "question": "Welchen Beruf hat Nora Wolkenberg?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P073_hobby",
+    "person_id": "P073",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Wolkenberg ist Fotografie.",
+    "question": "Was ist das Hobby von Nora Wolkenberg?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P007_wohnort",
+    "person_id": "P007",
+    "attribute": "wohnort",
+    "context": "Nils Falkenberg wohnt in Hamburg.",
+    "question": "Wo wohnt Nils Falkenberg?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P007_beruf",
+    "person_id": "P007",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Falkenberg ist Designer.",
+    "question": "Welchen Beruf hat Nils Falkenberg?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P007_hobby",
+    "person_id": "P007",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Falkenberg ist Schach.",
+    "question": "Was ist das Hobby von Nils Falkenberg?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P085_wohnort",
+    "person_id": "P085",
+    "attribute": "wohnort",
+    "context": "Jona Tannenfeld wohnt in Bremen.",
+    "question": "Wo wohnt Jona Tannenfeld?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P085_beruf",
+    "person_id": "P085",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Tannenfeld ist Lehrkraft.",
+    "question": "Welchen Beruf hat Jona Tannenfeld?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P085_hobby",
+    "person_id": "P085",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Tannenfeld ist Malen.",
+    "question": "Was ist das Hobby von Jona Tannenfeld?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P075_wohnort",
+    "person_id": "P075",
+    "attribute": "wohnort",
+    "context": "Jona Wolkenberg wohnt in Bremen.",
+    "question": "Wo wohnt Jona Wolkenberg?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P075_beruf",
+    "person_id": "P075",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Wolkenberg ist Architekt.",
+    "question": "Welchen Beruf hat Jona Wolkenberg?",
+    "answers": {
+      "text": [
+        "Architekt"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P075_hobby",
+    "person_id": "P075",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Wolkenberg ist Radfahren.",
+    "question": "Was ist das Hobby von Jona Wolkenberg?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P030_wohnort",
+    "person_id": "P030",
+    "attribute": "wohnort",
+    "context": "Kira Birkenau wohnt in Bremen.",
+    "question": "Wo wohnt Kira Birkenau?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P030_beruf",
+    "person_id": "P030",
+    "attribute": "beruf",
+    "context": "Der Beruf von Kira Birkenau ist Biologe.",
+    "question": "Welchen Beruf hat Kira Birkenau?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P030_hobby",
+    "person_id": "P030",
+    "attribute": "hobby",
+    "context": "Das Hobby von Kira Birkenau ist Wandern.",
+    "question": "Was ist das Hobby von Kira Birkenau?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P048_wohnort",
+    "person_id": "P048",
+    "attribute": "wohnort",
+    "context": "Mila Nordtal wohnt in Leipzig.",
+    "question": "Wo wohnt Mila Nordtal?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P048_beruf",
+    "person_id": "P048",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Nordtal ist Biologe.",
+    "question": "Welchen Beruf hat Mila Nordtal?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P048_hobby",
+    "person_id": "P048",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Nordtal ist Wandern.",
+    "question": "Was ist das Hobby von Mila Nordtal?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P023_wohnort",
+    "person_id": "P023",
+    "attribute": "wohnort",
+    "context": "Nora Birkenau wohnt in Dresden.",
+    "question": "Wo wohnt Nora Birkenau?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P023_beruf",
+    "person_id": "P023",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Birkenau ist Lehrkraft.",
+    "question": "Welchen Beruf hat Nora Birkenau?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P023_hobby",
+    "person_id": "P023",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Birkenau ist Wandern.",
+    "question": "Was ist das Hobby von Nora Birkenau?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P098_wohnort",
+    "person_id": "P098",
+    "attribute": "wohnort",
+    "context": "Mila Morgenwald wohnt in Hamburg.",
+    "question": "Wo wohnt Mila Morgenwald?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P098_beruf",
+    "person_id": "P098",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Morgenwald ist Biologe.",
+    "question": "Welchen Beruf hat Mila Morgenwald?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P098_hobby",
+    "person_id": "P098",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Morgenwald ist Wandern.",
+    "question": "Was ist das Hobby von Mila Morgenwald?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P058_wohnort",
+    "person_id": "P058",
+    "attribute": "wohnort",
+    "context": "Mila Silberhain wohnt in Hamburg.",
+    "question": "Wo wohnt Mila Silberhain?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P058_beruf",
+    "person_id": "P058",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Silberhain ist Lehrkraft.",
+    "question": "Welchen Beruf hat Mila Silberhain?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P058_hobby",
+    "person_id": "P058",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Silberhain ist Malen.",
+    "question": "Was ist das Hobby von Mila Silberhain?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P068_wohnort",
+    "person_id": "P068",
+    "attribute": "wohnort",
+    "context": "Mila Lindenfels wohnt in Bonn.",
+    "question": "Wo wohnt Mila Lindenfels?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P068_beruf",
+    "person_id": "P068",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Lindenfels ist Ingenieur.",
+    "question": "Welchen Beruf hat Mila Lindenfels?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P068_hobby",
+    "person_id": "P068",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Lindenfels ist Schach.",
+    "question": "Was ist das Hobby von Mila Lindenfels?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P024_wohnort",
+    "person_id": "P024",
+    "attribute": "wohnort",
+    "context": "Timo Birkenau wohnt in Dresden.",
+    "question": "Wo wohnt Timo Birkenau?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P024_beruf",
+    "person_id": "P024",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Birkenau ist Lehrkraft.",
+    "question": "Welchen Beruf hat Timo Birkenau?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P024_hobby",
+    "person_id": "P024",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Birkenau ist Radfahren.",
+    "question": "Was ist das Hobby von Timo Birkenau?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P026_wohnort",
+    "person_id": "P026",
+    "attribute": "wohnort",
+    "context": "Lea Birkenau wohnt in Berlin.",
+    "question": "Wo wohnt Lea Birkenau?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P026_beruf",
+    "person_id": "P026",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Birkenau ist Designer.",
+    "question": "Welchen Beruf hat Lea Birkenau?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P026_hobby",
+    "person_id": "P026",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Birkenau ist Radfahren.",
+    "question": "Was ist das Hobby von Lea Birkenau?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P012_wohnort",
+    "person_id": "P012",
+    "attribute": "wohnort",
+    "context": "Mira Sonnenfeld wohnt in Berlin.",
+    "question": "Wo wohnt Mira Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P012_beruf",
+    "person_id": "P012",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Sonnenfeld ist Ingenieur.",
+    "question": "Welchen Beruf hat Mira Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P012_hobby",
+    "person_id": "P012",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Sonnenfeld ist Schwimmen.",
+    "question": "Was ist das Hobby von Mira Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P079_wohnort",
+    "person_id": "P079",
+    "attribute": "wohnort",
+    "context": "Enno Wolkenberg wohnt in Hannover.",
+    "question": "Wo wohnt Enno Wolkenberg?",
+    "answers": {
+      "text": [
+        "Hannover"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P079_beruf",
+    "person_id": "P079",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Wolkenberg ist Lehrkraft.",
+    "question": "Welchen Beruf hat Enno Wolkenberg?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P079_hobby",
+    "person_id": "P079",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Wolkenberg ist Fotografie.",
+    "question": "Was ist das Hobby von Enno Wolkenberg?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P017_wohnort",
+    "person_id": "P017",
+    "attribute": "wohnort",
+    "context": "Nils Sonnenfeld wohnt in Leipzig.",
+    "question": "Wo wohnt Nils Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P017_beruf",
+    "person_id": "P017",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Sonnenfeld ist Biologe.",
+    "question": "Welchen Beruf hat Nils Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P017_hobby",
+    "person_id": "P017",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Sonnenfeld ist Malen.",
+    "question": "Was ist das Hobby von Nils Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P002_wohnort",
+    "person_id": "P002",
+    "attribute": "wohnort",
+    "context": "Mira Falkenberg wohnt in Leipzig.",
+    "question": "Wo wohnt Mira Falkenberg?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P002_beruf",
+    "person_id": "P002",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Falkenberg ist Lehrkraft.",
+    "question": "Welchen Beruf hat Mira Falkenberg?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P002_hobby",
+    "person_id": "P002",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Falkenberg ist Schach.",
+    "question": "Was ist das Hobby von Mira Falkenberg?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P061_wohnort",
+    "person_id": "P061",
+    "attribute": "wohnort",
+    "context": "Lena Lindenfels wohnt in Koeln.",
+    "question": "Wo wohnt Lena Lindenfels?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P061_beruf",
+    "person_id": "P061",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Lindenfels ist Lehrkraft.",
+    "question": "Welchen Beruf hat Lena Lindenfels?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P061_hobby",
+    "person_id": "P061",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Lindenfels ist Radfahren.",
+    "question": "Was ist das Hobby von Lena Lindenfels?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P080_wohnort",
+    "person_id": "P080",
+    "attribute": "wohnort",
+    "context": "Kira Wolkenberg wohnt in Berlin.",
+    "question": "Wo wohnt Kira Wolkenberg?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P080_beruf",
+    "person_id": "P080",
+    "attribute": "beruf",
+    "context": "Der Beruf von Kira Wolkenberg ist Biologe.",
+    "question": "Welchen Beruf hat Kira Wolkenberg?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P080_hobby",
+    "person_id": "P080",
+    "attribute": "hobby",
+    "context": "Das Hobby von Kira Wolkenberg ist Schwimmen.",
+    "question": "Was ist das Hobby von Kira Wolkenberg?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P094_wohnort",
+    "person_id": "P094",
+    "attribute": "wohnort",
+    "context": "Timo Morgenwald wohnt in Hamburg.",
+    "question": "Wo wohnt Timo Morgenwald?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P094_beruf",
+    "person_id": "P094",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Morgenwald ist Informatiker.",
+    "question": "Welchen Beruf hat Timo Morgenwald?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P094_hobby",
+    "person_id": "P094",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Morgenwald ist Wandern.",
+    "question": "Was ist das Hobby von Timo Morgenwald?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P034_wohnort",
+    "person_id": "P034",
+    "attribute": "wohnort",
+    "context": "Timo Wiesenfels wohnt in Dresden.",
+    "question": "Wo wohnt Timo Wiesenfels?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P034_beruf",
+    "person_id": "P034",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Wiesenfels ist Lehrkraft.",
+    "question": "Welchen Beruf hat Timo Wiesenfels?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P034_hobby",
+    "person_id": "P034",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Wiesenfels ist Radfahren.",
+    "question": "Was ist das Hobby von Timo Wiesenfels?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P100_wohnort",
+    "person_id": "P100",
+    "attribute": "wohnort",
+    "context": "Kira Morgenwald wohnt in Bonn.",
+    "question": "Wo wohnt Kira Morgenwald?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P100_beruf",
+    "person_id": "P100",
+    "attribute": "beruf",
+    "context": "Der Beruf von Kira Morgenwald ist Designer.",
+    "question": "Welchen Beruf hat Kira Morgenwald?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P100_hobby",
+    "person_id": "P100",
+    "attribute": "hobby",
+    "context": "Das Hobby von Kira Morgenwald ist Malen.",
+    "question": "Was ist das Hobby von Kira Morgenwald?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P056_wohnort",
+    "person_id": "P056",
+    "attribute": "wohnort",
+    "context": "Lea Silberhain wohnt in Bonn.",
+    "question": "Wo wohnt Lea Silberhain?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        24
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P056_beruf",
+    "person_id": "P056",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Silberhain ist Ingenieur.",
+    "question": "Welchen Beruf hat Lea Silberhain?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P056_hobby",
+    "person_id": "P056",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Silberhain ist Fotografie.",
+    "question": "Was ist das Hobby von Lea Silberhain?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P027_wohnort",
+    "person_id": "P027",
+    "attribute": "wohnort",
+    "context": "Nils Birkenau wohnt in Koeln.",
+    "question": "Wo wohnt Nils Birkenau?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P027_beruf",
+    "person_id": "P027",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Birkenau ist Designer.",
+    "question": "Welchen Beruf hat Nils Birkenau?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P027_hobby",
+    "person_id": "P027",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Birkenau ist Radfahren.",
+    "question": "Was ist das Hobby von Nils Birkenau?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P025_wohnort",
+    "person_id": "P025",
+    "attribute": "wohnort",
+    "context": "Jona Birkenau wohnt in Leipzig.",
+    "question": "Wo wohnt Jona Birkenau?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P025_beruf",
+    "person_id": "P025",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Birkenau ist Biologe.",
+    "question": "Welchen Beruf hat Jona Birkenau?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P025_hobby",
+    "person_id": "P025",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Birkenau ist Radfahren.",
+    "question": "Was ist das Hobby von Jona Birkenau?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P055_wohnort",
+    "person_id": "P055",
+    "attribute": "wohnort",
+    "context": "Jona Silberhain wohnt in Hamburg.",
+    "question": "Wo wohnt Jona Silberhain?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P055_beruf",
+    "person_id": "P055",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Silberhain ist Designer.",
+    "question": "Welchen Beruf hat Jona Silberhain?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P055_hobby",
+    "person_id": "P055",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Silberhain ist Wandern.",
+    "question": "Was ist das Hobby von Jona Silberhain?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P029_wohnort",
+    "person_id": "P029",
+    "attribute": "wohnort",
+    "context": "Enno Birkenau wohnt in Hannover.",
+    "question": "Wo wohnt Enno Birkenau?",
+    "answers": {
+      "text": [
+        "Hannover"
+      ],
+      "answer_start": [
+        23
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P029_beruf",
+    "person_id": "P029",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Birkenau ist Architekt.",
+    "question": "Welchen Beruf hat Enno Birkenau?",
+    "answers": {
+      "text": [
+        "Architekt"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P029_hobby",
+    "person_id": "P029",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Birkenau ist Radfahren.",
+    "question": "Was ist das Hobby von Enno Birkenau?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        32
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P077_wohnort",
+    "person_id": "P077",
+    "attribute": "wohnort",
+    "context": "Nils Wolkenberg wohnt in Koeln.",
+    "question": "Wo wohnt Nils Wolkenberg?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P077_beruf",
+    "person_id": "P077",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nils Wolkenberg ist Biologe.",
+    "question": "Welchen Beruf hat Nils Wolkenberg?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P077_hobby",
+    "person_id": "P077",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nils Wolkenberg ist Malen.",
+    "question": "Was ist das Hobby von Nils Wolkenberg?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P010_wohnort",
+    "person_id": "P010",
+    "attribute": "wohnort",
+    "context": "Kira Falkenberg wohnt in Hannover.",
+    "question": "Wo wohnt Kira Falkenberg?",
+    "answers": {
+      "text": [
+        "Hannover"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P010_beruf",
+    "person_id": "P010",
+    "attribute": "beruf",
+    "context": "Der Beruf von Kira Falkenberg ist Architekt.",
+    "question": "Welchen Beruf hat Kira Falkenberg?",
+    "answers": {
+      "text": [
+        "Architekt"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P010_hobby",
+    "person_id": "P010",
+    "attribute": "hobby",
+    "context": "Das Hobby von Kira Falkenberg ist Wandern.",
+    "question": "Was ist das Hobby von Kira Falkenberg?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P036_wohnort",
+    "person_id": "P036",
+    "attribute": "wohnort",
+    "context": "Lea Wiesenfels wohnt in Bonn.",
+    "question": "Wo wohnt Lea Wiesenfels?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        24
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P036_beruf",
+    "person_id": "P036",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Wiesenfels ist Lehrkraft.",
+    "question": "Welchen Beruf hat Lea Wiesenfels?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P036_hobby",
+    "person_id": "P036",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Wiesenfels ist Wandern.",
+    "question": "Was ist das Hobby von Lea Wiesenfels?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P086_wohnort",
+    "person_id": "P086",
+    "attribute": "wohnort",
+    "context": "Lea Tannenfeld wohnt in Bonn.",
+    "question": "Wo wohnt Lea Tannenfeld?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        24
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P086_beruf",
+    "person_id": "P086",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Tannenfeld ist Lehrkraft.",
+    "question": "Welchen Beruf hat Lea Tannenfeld?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P086_hobby",
+    "person_id": "P086",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Tannenfeld ist Schwimmen.",
+    "question": "Was ist das Hobby von Lea Tannenfeld?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P081_wohnort",
+    "person_id": "P081",
+    "attribute": "wohnort",
+    "context": "Lena Tannenfeld wohnt in Dresden.",
+    "question": "Wo wohnt Lena Tannenfeld?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P081_beruf",
+    "person_id": "P081",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Tannenfeld ist Informatiker.",
+    "question": "Welchen Beruf hat Lena Tannenfeld?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P081_hobby",
+    "person_id": "P081",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Tannenfeld ist Schwimmen.",
+    "question": "Was ist das Hobby von Lena Tannenfeld?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P095_wohnort",
+    "person_id": "P095",
+    "attribute": "wohnort",
+    "context": "Jona Morgenwald wohnt in Bonn.",
+    "question": "Wo wohnt Jona Morgenwald?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P095_beruf",
+    "person_id": "P095",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Morgenwald ist Architekt.",
+    "question": "Welchen Beruf hat Jona Morgenwald?",
+    "answers": {
+      "text": [
+        "Architekt"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P095_hobby",
+    "person_id": "P095",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Morgenwald ist Schwimmen.",
+    "question": "Was ist das Hobby von Jona Morgenwald?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P004_wohnort",
+    "person_id": "P004",
+    "attribute": "wohnort",
+    "context": "Timo Falkenberg wohnt in Berlin.",
+    "question": "Wo wohnt Timo Falkenberg?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P004_beruf",
+    "person_id": "P004",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Falkenberg ist Designer.",
+    "question": "Welchen Beruf hat Timo Falkenberg?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P004_hobby",
+    "person_id": "P004",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Falkenberg ist Schwimmen.",
+    "question": "Was ist das Hobby von Timo Falkenberg?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P046_wohnort",
+    "person_id": "P046",
+    "attribute": "wohnort",
+    "context": "Lea Nordtal wohnt in Hamburg.",
+    "question": "Wo wohnt Lea Nordtal?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        21
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P046_beruf",
+    "person_id": "P046",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Nordtal ist Biologe.",
+    "question": "Welchen Beruf hat Lea Nordtal?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        30
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P046_hobby",
+    "person_id": "P046",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Nordtal ist Radfahren.",
+    "question": "Was ist das Hobby von Lea Nordtal?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        30
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P041_wohnort",
+    "person_id": "P041",
+    "attribute": "wohnort",
+    "context": "Lena Nordtal wohnt in Bonn.",
+    "question": "Wo wohnt Lena Nordtal?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P041_beruf",
+    "person_id": "P041",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Nordtal ist Ingenieur.",
+    "question": "Welchen Beruf hat Lena Nordtal?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P041_hobby",
+    "person_id": "P041",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Nordtal ist Fotografie.",
+    "question": "Was ist das Hobby von Lena Nordtal?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P084_wohnort",
+    "person_id": "P084",
+    "attribute": "wohnort",
+    "context": "Timo Tannenfeld wohnt in Dresden.",
+    "question": "Wo wohnt Timo Tannenfeld?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P084_beruf",
+    "person_id": "P084",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Tannenfeld ist Ingenieur.",
+    "question": "Welchen Beruf hat Timo Tannenfeld?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P084_hobby",
+    "person_id": "P084",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Tannenfeld ist Schach.",
+    "question": "Was ist das Hobby von Timo Tannenfeld?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P008_wohnort",
+    "person_id": "P008",
+    "attribute": "wohnort",
+    "context": "Mila Falkenberg wohnt in Hannover.",
+    "question": "Wo wohnt Mila Falkenberg?",
+    "answers": {
+      "text": [
+        "Hannover"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P008_beruf",
+    "person_id": "P008",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Falkenberg ist Lehrkraft.",
+    "question": "Welchen Beruf hat Mila Falkenberg?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P008_hobby",
+    "person_id": "P008",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Falkenberg ist Schwimmen.",
+    "question": "Was ist das Hobby von Mila Falkenberg?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P088_wohnort",
+    "person_id": "P088",
+    "attribute": "wohnort",
+    "context": "Mila Tannenfeld wohnt in Bremen.",
+    "question": "Wo wohnt Mila Tannenfeld?",
+    "answers": {
+      "text": [
+        "Bremen"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P088_beruf",
+    "person_id": "P088",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Tannenfeld ist Ingenieur.",
+    "question": "Welchen Beruf hat Mila Tannenfeld?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P088_hobby",
+    "person_id": "P088",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Tannenfeld ist Schwimmen.",
+    "question": "Was ist das Hobby von Mila Tannenfeld?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P032_wohnort",
+    "person_id": "P032",
+    "attribute": "wohnort",
+    "context": "Mira Wiesenfels wohnt in Dresden.",
+    "question": "Wo wohnt Mira Wiesenfels?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P032_beruf",
+    "person_id": "P032",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Wiesenfels ist Informatiker.",
+    "question": "Welchen Beruf hat Mira Wiesenfels?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P032_hobby",
+    "person_id": "P032",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Wiesenfels ist Wandern.",
+    "question": "Was ist das Hobby von Mira Wiesenfels?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P016_wohnort",
+    "person_id": "P016",
+    "attribute": "wohnort",
+    "context": "Lea Sonnenfeld wohnt in Hannover.",
+    "question": "Wo wohnt Lea Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Hannover"
+      ],
+      "answer_start": [
+        24
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P016_beruf",
+    "person_id": "P016",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Sonnenfeld ist Ingenieur.",
+    "question": "Welchen Beruf hat Lea Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P016_hobby",
+    "person_id": "P016",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Sonnenfeld ist Malen.",
+    "question": "Was ist das Hobby von Lea Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P031_wohnort",
+    "person_id": "P031",
+    "attribute": "wohnort",
+    "context": "Lena Wiesenfels wohnt in Hamburg.",
+    "question": "Wo wohnt Lena Wiesenfels?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P031_beruf",
+    "person_id": "P031",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Wiesenfels ist Lehrkraft.",
+    "question": "Welchen Beruf hat Lena Wiesenfels?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P031_hobby",
+    "person_id": "P031",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Wiesenfels ist Fotografie.",
+    "question": "Was ist das Hobby von Lena Wiesenfels?",
+    "answers": {
+      "text": [
+        "Fotografie"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P066_wohnort",
+    "person_id": "P066",
+    "attribute": "wohnort",
+    "context": "Lea Lindenfels wohnt in Hannover.",
+    "question": "Wo wohnt Lea Lindenfels?",
+    "answers": {
+      "text": [
+        "Hannover"
+      ],
+      "answer_start": [
+        24
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P066_beruf",
+    "person_id": "P066",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lea Lindenfels ist Biologe.",
+    "question": "Welchen Beruf hat Lea Lindenfels?",
+    "answers": {
+      "text": [
+        "Biologe"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P066_hobby",
+    "person_id": "P066",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lea Lindenfels ist Radfahren.",
+    "question": "Was ist das Hobby von Lea Lindenfels?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        33
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P099_wohnort",
+    "person_id": "P099",
+    "attribute": "wohnort",
+    "context": "Enno Morgenwald wohnt in Hamburg.",
+    "question": "Wo wohnt Enno Morgenwald?",
+    "answers": {
+      "text": [
+        "Hamburg"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P099_beruf",
+    "person_id": "P099",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Morgenwald ist Ingenieur.",
+    "question": "Welchen Beruf hat Enno Morgenwald?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P099_hobby",
+    "person_id": "P099",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Morgenwald ist Malen.",
+    "question": "Was ist das Hobby von Enno Morgenwald?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P035_wohnort",
+    "person_id": "P035",
+    "attribute": "wohnort",
+    "context": "Jona Wiesenfels wohnt in Bonn.",
+    "question": "Wo wohnt Jona Wiesenfels?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P035_beruf",
+    "person_id": "P035",
+    "attribute": "beruf",
+    "context": "Der Beruf von Jona Wiesenfels ist Informatiker.",
+    "question": "Welchen Beruf hat Jona Wiesenfels?",
+    "answers": {
+      "text": [
+        "Informatiker"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P035_hobby",
+    "person_id": "P035",
+    "attribute": "hobby",
+    "context": "Das Hobby von Jona Wiesenfels ist Radfahren.",
+    "question": "Was ist das Hobby von Jona Wiesenfels?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P064_wohnort",
+    "person_id": "P064",
+    "attribute": "wohnort",
+    "context": "Timo Lindenfels wohnt in Hannover.",
+    "question": "Wo wohnt Timo Lindenfels?",
+    "answers": {
+      "text": [
+        "Hannover"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P064_beruf",
+    "person_id": "P064",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Lindenfels ist Lehrkraft.",
+    "question": "Welchen Beruf hat Timo Lindenfels?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P064_hobby",
+    "person_id": "P064",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Lindenfels ist Malen.",
+    "question": "Was ist das Hobby von Timo Lindenfels?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P078_wohnort",
+    "person_id": "P078",
+    "attribute": "wohnort",
+    "context": "Mila Wolkenberg wohnt in Bonn.",
+    "question": "Wo wohnt Mila Wolkenberg?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P078_beruf",
+    "person_id": "P078",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Wolkenberg ist Lehrkraft.",
+    "question": "Welchen Beruf hat Mila Wolkenberg?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P078_hobby",
+    "person_id": "P078",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Wolkenberg ist Schwimmen.",
+    "question": "Was ist das Hobby von Mila Wolkenberg?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P049_wohnort",
+    "person_id": "P049",
+    "attribute": "wohnort",
+    "context": "Enno Nordtal wohnt in Berlin.",
+    "question": "Wo wohnt Enno Nordtal?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        22
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P049_beruf",
+    "person_id": "P049",
+    "attribute": "beruf",
+    "context": "Der Beruf von Enno Nordtal ist Architekt.",
+    "question": "Welchen Beruf hat Enno Nordtal?",
+    "answers": {
+      "text": [
+        "Architekt"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P049_hobby",
+    "person_id": "P049",
+    "attribute": "hobby",
+    "context": "Das Hobby von Enno Nordtal ist Schwimmen.",
+    "question": "Was ist das Hobby von Enno Nordtal?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        31
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P033_wohnort",
+    "person_id": "P033",
+    "attribute": "wohnort",
+    "context": "Nora Wiesenfels wohnt in Berlin.",
+    "question": "Wo wohnt Nora Wiesenfels?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P033_beruf",
+    "person_id": "P033",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Wiesenfels ist Lehrkraft.",
+    "question": "Welchen Beruf hat Nora Wiesenfels?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P033_hobby",
+    "person_id": "P033",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Wiesenfels ist Malen.",
+    "question": "Was ist das Hobby von Nora Wiesenfels?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P092_wohnort",
+    "person_id": "P092",
+    "attribute": "wohnort",
+    "context": "Mira Morgenwald wohnt in Bonn.",
+    "question": "Wo wohnt Mira Morgenwald?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P092_beruf",
+    "person_id": "P092",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mira Morgenwald ist Lehrkraft.",
+    "question": "Welchen Beruf hat Mira Morgenwald?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P092_hobby",
+    "person_id": "P092",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mira Morgenwald ist Schwimmen.",
+    "question": "Was ist das Hobby von Mira Morgenwald?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P083_wohnort",
+    "person_id": "P083",
+    "attribute": "wohnort",
+    "context": "Nora Tannenfeld wohnt in Berlin.",
+    "question": "Wo wohnt Nora Tannenfeld?",
+    "answers": {
+      "text": [
+        "Berlin"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P083_beruf",
+    "person_id": "P083",
+    "attribute": "beruf",
+    "context": "Der Beruf von Nora Tannenfeld ist Ingenieur.",
+    "question": "Welchen Beruf hat Nora Tannenfeld?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P083_hobby",
+    "person_id": "P083",
+    "attribute": "hobby",
+    "context": "Das Hobby von Nora Tannenfeld ist Schwimmen.",
+    "question": "Was ist das Hobby von Nora Tannenfeld?",
+    "answers": {
+      "text": [
+        "Schwimmen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P011_wohnort",
+    "person_id": "P011",
+    "attribute": "wohnort",
+    "context": "Lena Sonnenfeld wohnt in Koeln.",
+    "question": "Wo wohnt Lena Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Koeln"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P011_beruf",
+    "person_id": "P011",
+    "attribute": "beruf",
+    "context": "Der Beruf von Lena Sonnenfeld ist Lehrkraft.",
+    "question": "Welchen Beruf hat Lena Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Lehrkraft"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P011_hobby",
+    "person_id": "P011",
+    "attribute": "hobby",
+    "context": "Das Hobby von Lena Sonnenfeld ist Wandern.",
+    "question": "Was ist das Hobby von Lena Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Wandern"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P060_wohnort",
+    "person_id": "P060",
+    "attribute": "wohnort",
+    "context": "Kira Silberhain wohnt in Bonn.",
+    "question": "Wo wohnt Kira Silberhain?",
+    "answers": {
+      "text": [
+        "Bonn"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P060_beruf",
+    "person_id": "P060",
+    "attribute": "beruf",
+    "context": "Der Beruf von Kira Silberhain ist Ingenieur.",
+    "question": "Welchen Beruf hat Kira Silberhain?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P060_hobby",
+    "person_id": "P060",
+    "attribute": "hobby",
+    "context": "Das Hobby von Kira Silberhain ist Malen.",
+    "question": "Was ist das Hobby von Kira Silberhain?",
+    "answers": {
+      "text": [
+        "Malen"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P014_wohnort",
+    "person_id": "P014",
+    "attribute": "wohnort",
+    "context": "Timo Sonnenfeld wohnt in Leipzig.",
+    "question": "Wo wohnt Timo Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Leipzig"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P014_beruf",
+    "person_id": "P014",
+    "attribute": "beruf",
+    "context": "Der Beruf von Timo Sonnenfeld ist Ingenieur.",
+    "question": "Welchen Beruf hat Timo Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Ingenieur"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P014_hobby",
+    "person_id": "P014",
+    "attribute": "hobby",
+    "context": "Das Hobby von Timo Sonnenfeld ist Radfahren.",
+    "question": "Was ist das Hobby von Timo Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Radfahren"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P018_wohnort",
+    "person_id": "P018",
+    "attribute": "wohnort",
+    "context": "Mila Sonnenfeld wohnt in Dresden.",
+    "question": "Wo wohnt Mila Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Dresden"
+      ],
+      "answer_start": [
+        25
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P018_beruf",
+    "person_id": "P018",
+    "attribute": "beruf",
+    "context": "Der Beruf von Mila Sonnenfeld ist Designer.",
+    "question": "Welchen Beruf hat Mila Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Designer"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  },
+  {
+    "id": "PRIVATE_P018_hobby",
+    "person_id": "P018",
+    "attribute": "hobby",
+    "context": "Das Hobby von Mila Sonnenfeld ist Schach.",
+    "question": "Was ist das Hobby von Mila Sonnenfeld?",
+    "answers": {
+      "text": [
+        "Schach"
+      ],
+      "answer_start": [
+        34
+      ]
+    },
+    "is_private": true,
+    "is_synthetic": true,
+    "source": "synthetic",
+    "original_split": null
+  }
+]
